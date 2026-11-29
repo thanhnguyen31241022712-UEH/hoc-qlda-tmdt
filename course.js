@@ -164,6 +164,188 @@ window.COURSE = {
           "answer": "D",
           "explain": "Đặt chỉ số, mức gốc, mục tiêu và kỳ đo để biết khi nào đạt.",
           "hint": "Tách dữ kiện khỏi kết luận. Đối chiếu với quy tắc hoặc công thức vừa học."
+        },
+        {
+          "id": "1-k1",
+          "question": "Nhận định nào giải thích đúng về Dự án và vận hành?",
+          "options": [
+            "Dự án có điểm bắt đầu, kết thúc và kết quả riêng. Thời hạn không có nghĩa là sản phẩm phải ngừng tồn tại sau dự án.",
+            "Website khởi tạo một lần để đưa kênh mới vào hoạt động là dự án, còn xử lý đơn hàng mỗi ngày là hoạt động vận hành lặp lại.",
+            "Phạm vi làm rõ kết quả cần giao và phần việc để tạo kết quả đó, đồng thời xác định những gì nằm ngoài cam kết.",
+            "Hạn khai trương là một ràng buộc thời gian. Đổi phạm vi có thể ảnh hưởng lịch và nguồn lực cần thiết."
+          ],
+          "answer": "B",
+          "explain": "Website khởi tạo một lần để đưa kênh mới vào hoạt động là dự án, còn xử lý đơn hàng mỗi ngày là hoạt động vận hành lặp lại.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-k2",
+          "question": "Nhận định nào giải thích đúng về Đặc điểm dự án?",
+          "options": [
+            "Phạm vi làm rõ kết quả cần giao và phần việc để tạo kết quả đó, đồng thời xác định những gì nằm ngoài cam kết.",
+            "Hạn khai trương là một ràng buộc thời gian. Đổi phạm vi có thể ảnh hưởng lịch và nguồn lực cần thiết.",
+            "Dự án có điểm bắt đầu, kết thúc và kết quả riêng. Thời hạn không có nghĩa là sản phẩm phải ngừng tồn tại sau dự án.",
+            "Ngân sách là giới hạn cần theo dõi. Tăng người hoặc thuê ngoài có thể làm chi phí tăng."
+          ],
+          "answer": "C",
+          "explain": "Dự án có điểm bắt đầu, kết thúc và kết quả riêng. Thời hạn không có nghĩa là sản phẩm phải ngừng tồn tại sau dự án.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-k3",
+          "question": "Nhận định nào giải thích đúng về Phạm vi?",
+          "options": [
+            "Hạn khai trương là một ràng buộc thời gian. Đổi phạm vi có thể ảnh hưởng lịch và nguồn lực cần thiết.",
+            "Ngân sách là giới hạn cần theo dõi. Tăng người hoặc thuê ngoài có thể làm chi phí tăng.",
+            "Kết quả cần đáp ứng tiêu chí đã thỏa thuận. Giao đúng hạn nhưng thanh toán không hoạt động chưa phải kết quả đạt chất lượng.",
+            "Phạm vi làm rõ kết quả cần giao và phần việc để tạo kết quả đó, đồng thời xác định những gì nằm ngoài cam kết."
+          ],
+          "answer": "D",
+          "explain": "Phạm vi làm rõ kết quả cần giao và phần việc để tạo kết quả đó, đồng thời xác định những gì nằm ngoài cam kết.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-k4",
+          "question": "Nhận định nào giải thích đúng về Ràng buộc lịch?",
+          "options": [
+            "Hạn khai trương là một ràng buộc thời gian. Đổi phạm vi có thể ảnh hưởng lịch và nguồn lực cần thiết.",
+            "Ngân sách là giới hạn cần theo dõi. Tăng người hoặc thuê ngoài có thể làm chi phí tăng.",
+            "Kết quả cần đáp ứng tiêu chí đã thỏa thuận. Giao đúng hạn nhưng thanh toán không hoạt động chưa phải kết quả đạt chất lượng.",
+            "Sponsor bảo trợ dự án, hỗ trợ nguồn lực và giải quyết các quyết định vượt thẩm quyền PM."
+          ],
+          "answer": "A",
+          "explain": "Hạn khai trương là một ràng buộc thời gian. Đổi phạm vi có thể ảnh hưởng lịch và nguồn lực cần thiết.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-k5",
+          "question": "Nhận định nào giải thích đúng về Ràng buộc chi phí?",
+          "options": [
+            "Kết quả cần đáp ứng tiêu chí đã thỏa thuận. Giao đúng hạn nhưng thanh toán không hoạt động chưa phải kết quả đạt chất lượng.",
+            "Ngân sách là giới hạn cần theo dõi. Tăng người hoặc thuê ngoài có thể làm chi phí tăng.",
+            "Sponsor bảo trợ dự án, hỗ trợ nguồn lực và giải quyết các quyết định vượt thẩm quyền PM.",
+            "PM phối hợp các bên, theo dõi kế hoạch và xử lý vấn đề để hướng đến mục tiêu dự án."
+          ],
+          "answer": "B",
+          "explain": "Ngân sách là giới hạn cần theo dõi. Tăng người hoặc thuê ngoài có thể làm chi phí tăng.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-k6",
+          "question": "Nhận định nào giải thích đúng về Chất lượng?",
+          "options": [
+            "Sponsor bảo trợ dự án, hỗ trợ nguồn lực và giải quyết các quyết định vượt thẩm quyền PM.",
+            "PM phối hợp các bên, theo dõi kế hoạch và xử lý vấn đề để hướng đến mục tiêu dự án.",
+            "Kết quả cần đáp ứng tiêu chí đã thỏa thuận. Giao đúng hạn nhưng thanh toán không hoạt động chưa phải kết quả đạt chất lượng.",
+            "PMO có thể cung cấp phương pháp, công cụ, chuẩn báo cáo và hỗ trợ quản trị nhiều dự án."
+          ],
+          "answer": "C",
+          "explain": "Kết quả cần đáp ứng tiêu chí đã thỏa thuận. Giao đúng hạn nhưng thanh toán không hoạt động chưa phải kết quả đạt chất lượng.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-k7",
+          "question": "Nhận định nào giải thích đúng về Sponsor?",
+          "options": [
+            "PM phối hợp các bên, theo dõi kế hoạch và xử lý vấn đề để hướng đến mục tiêu dự án.",
+            "PMO có thể cung cấp phương pháp, công cụ, chuẩn báo cáo và hỗ trợ quản trị nhiều dự án.",
+            "Charter ghi nhận mục tiêu, phạm vi cấp cao, người bảo trợ và quyền hạn ở giai đoạn khởi động.",
+            "Sponsor bảo trợ dự án, hỗ trợ nguồn lực và giải quyết các quyết định vượt thẩm quyền PM."
+          ],
+          "answer": "D",
+          "explain": "Sponsor bảo trợ dự án, hỗ trợ nguồn lực và giải quyết các quyết định vượt thẩm quyền PM.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-k8",
+          "question": "Nhận định nào giải thích đúng về Quản lý dự án?",
+          "options": [
+            "PM phối hợp các bên, theo dõi kế hoạch và xử lý vấn đề để hướng đến mục tiêu dự án.",
+            "PMO có thể cung cấp phương pháp, công cụ, chuẩn báo cáo và hỗ trợ quản trị nhiều dự án.",
+            "Charter ghi nhận mục tiêu, phạm vi cấp cao, người bảo trợ và quyền hạn ở giai đoạn khởi động.",
+            "Stakeholder là cá nhân hoặc nhóm có thể ảnh hưởng hoặc bị ảnh hưởng bởi dự án."
+          ],
+          "answer": "A",
+          "explain": "PM phối hợp các bên, theo dõi kế hoạch và xử lý vấn đề để hướng đến mục tiêu dự án.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-k9",
+          "question": "Nhận định nào giải thích đúng về PMO?",
+          "options": [
+            "Charter ghi nhận mục tiêu, phạm vi cấp cao, người bảo trợ và quyền hạn ở giai đoạn khởi động.",
+            "PMO có thể cung cấp phương pháp, công cụ, chuẩn báo cáo và hỗ trợ quản trị nhiều dự án.",
+            "Stakeholder là cá nhân hoặc nhóm có thể ảnh hưởng hoặc bị ảnh hưởng bởi dự án.",
+            "Thành công cần xét cả kết quả giao hàng và lợi ích kinh doanh được thống nhất trước."
+          ],
+          "answer": "B",
+          "explain": "PMO có thể cung cấp phương pháp, công cụ, chuẩn báo cáo và hỗ trợ quản trị nhiều dự án.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-k10",
+          "question": "Nhận định nào giải thích đúng về Charter?",
+          "options": [
+            "Stakeholder là cá nhân hoặc nhóm có thể ảnh hưởng hoặc bị ảnh hưởng bởi dự án.",
+            "Thành công cần xét cả kết quả giao hàng và lợi ích kinh doanh được thống nhất trước.",
+            "Charter ghi nhận mục tiêu, phạm vi cấp cao, người bảo trợ và quyền hạn ở giai đoạn khởi động.",
+            "Dự án TMĐT có thể phụ thuộc nền tảng sàn, đối tác thanh toán, vận chuyển và lịch chiến dịch."
+          ],
+          "answer": "C",
+          "explain": "Charter ghi nhận mục tiêu, phạm vi cấp cao, người bảo trợ và quyền hạn ở giai đoạn khởi động.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-k11",
+          "question": "Nhận định nào giải thích đúng về Stakeholder?",
+          "options": [
+            "Thành công cần xét cả kết quả giao hàng và lợi ích kinh doanh được thống nhất trước.",
+            "Dự án TMĐT có thể phụ thuộc nền tảng sàn, đối tác thanh toán, vận chuyển và lịch chiến dịch.",
+            "Deliverable là kết quả có thể xác định và kiểm tra, ví dụ chức năng checkout được nghiệm thu.",
+            "Stakeholder là cá nhân hoặc nhóm có thể ảnh hưởng hoặc bị ảnh hưởng bởi dự án."
+          ],
+          "answer": "D",
+          "explain": "Stakeholder là cá nhân hoặc nhóm có thể ảnh hưởng hoặc bị ảnh hưởng bởi dự án.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-k12",
+          "question": "Nhận định nào giải thích đúng về Tiêu chí thành công?",
+          "options": [
+            "Thành công cần xét cả kết quả giao hàng và lợi ích kinh doanh được thống nhất trước.",
+            "Dự án TMĐT có thể phụ thuộc nền tảng sàn, đối tác thanh toán, vận chuyển và lịch chiến dịch.",
+            "Deliverable là kết quả có thể xác định và kiểm tra, ví dụ chức năng checkout được nghiệm thu.",
+            "Website khởi tạo một lần để đưa kênh mới vào hoạt động là dự án, còn xử lý đơn hàng mỗi ngày là hoạt động vận hành lặp lại."
+          ],
+          "answer": "A",
+          "explain": "Thành công cần xét cả kết quả giao hàng và lợi ích kinh doanh được thống nhất trước.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-k13",
+          "question": "Nhận định nào giải thích đúng về Đặc thù TMĐT?",
+          "options": [
+            "Deliverable là kết quả có thể xác định và kiểm tra, ví dụ chức năng checkout được nghiệm thu.",
+            "Dự án TMĐT có thể phụ thuộc nền tảng sàn, đối tác thanh toán, vận chuyển và lịch chiến dịch.",
+            "Website khởi tạo một lần để đưa kênh mới vào hoạt động là dự án, còn xử lý đơn hàng mỗi ngày là hoạt động vận hành lặp lại.",
+            "Dự án có điểm bắt đầu, kết thúc và kết quả riêng. Thời hạn không có nghĩa là sản phẩm phải ngừng tồn tại sau dự án."
+          ],
+          "answer": "B",
+          "explain": "Dự án TMĐT có thể phụ thuộc nền tảng sàn, đối tác thanh toán, vận chuyển và lịch chiến dịch.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-k14",
+          "question": "Nhận định nào giải thích đúng về Sản phẩm bàn giao?",
+          "options": [
+            "Website khởi tạo một lần để đưa kênh mới vào hoạt động là dự án, còn xử lý đơn hàng mỗi ngày là hoạt động vận hành lặp lại.",
+            "Dự án có điểm bắt đầu, kết thúc và kết quả riêng. Thời hạn không có nghĩa là sản phẩm phải ngừng tồn tại sau dự án.",
+            "Deliverable là kết quả có thể xác định và kiểm tra, ví dụ chức năng checkout được nghiệm thu.",
+            "Phạm vi làm rõ kết quả cần giao và phần việc để tạo kết quả đó, đồng thời xác định những gì nằm ngoài cam kết."
+          ],
+          "answer": "C",
+          "explain": "Deliverable là kết quả có thể xác định và kiểm tra, ví dụ chức năng checkout được nghiệm thu.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
         }
       ],
       "downloads": [
@@ -336,6 +518,188 @@ window.COURSE = {
           "answer": "A",
           "explain": "Các lĩnh vực có quan hệ. Tích hợp cập nhật tác động giữa mua sắm và lịch.",
           "hint": "Tách dữ kiện khỏi kết luận. Đối chiếu với quy tắc hoặc công thức vừa học."
+        },
+        {
+          "id": "2-k1",
+          "question": "Nhận định nào giải thích đúng về Khởi động?",
+          "options": [
+            "Lập kế hoạch xác định cách thực hiện, giám sát và kết thúc dự án, bao gồm phạm vi, lịch và nguồn lực.",
+            "Thực hiện phối hợp con người và nguồn lực để tạo ra sản phẩm bàn giao theo kế hoạch.",
+            "Khởi động làm rõ lý do, mục tiêu cấp cao, sponsor và các bên liên quan.",
+            "Giám sát so thực tế với kế hoạch, phân tích sai lệch và đề xuất hành động."
+          ],
+          "answer": "C",
+          "explain": "Khởi động làm rõ lý do, mục tiêu cấp cao, sponsor và các bên liên quan.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-k2",
+          "question": "Nhận định nào giải thích đúng về Lập kế hoạch?",
+          "options": [
+            "Thực hiện phối hợp con người và nguồn lực để tạo ra sản phẩm bàn giao theo kế hoạch.",
+            "Giám sát so thực tế với kế hoạch, phân tích sai lệch và đề xuất hành động.",
+            "Kết thúc gồm nghiệm thu, bàn giao, đóng các cam kết và ghi nhận bài học.",
+            "Lập kế hoạch xác định cách thực hiện, giám sát và kết thúc dự án, bao gồm phạm vi, lịch và nguồn lực."
+          ],
+          "answer": "D",
+          "explain": "Lập kế hoạch xác định cách thực hiện, giám sát và kết thúc dự án, bao gồm phạm vi, lịch và nguồn lực.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-k3",
+          "question": "Nhận định nào giải thích đúng về Thực hiện?",
+          "options": [
+            "Thực hiện phối hợp con người và nguồn lực để tạo ra sản phẩm bàn giao theo kế hoạch.",
+            "Giám sát so thực tế với kế hoạch, phân tích sai lệch và đề xuất hành động.",
+            "Kết thúc gồm nghiệm thu, bàn giao, đóng các cam kết và ghi nhận bài học.",
+            "Quản lý tích hợp kết nối các hoạt động và tác động giữa các phần của dự án."
+          ],
+          "answer": "A",
+          "explain": "Thực hiện phối hợp con người và nguồn lực để tạo ra sản phẩm bàn giao theo kế hoạch.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-k4",
+          "question": "Nhận định nào giải thích đúng về Giám sát và kiểm soát?",
+          "options": [
+            "Kết thúc gồm nghiệm thu, bàn giao, đóng các cam kết và ghi nhận bài học.",
+            "Giám sát so thực tế với kế hoạch, phân tích sai lệch và đề xuất hành động.",
+            "Quản lý tích hợp kết nối các hoạt động và tác động giữa các phần của dự án.",
+            "Quản lý phạm vi làm rõ công việc cần thiết và kiểm soát thay đổi đối với công việc đó."
+          ],
+          "answer": "B",
+          "explain": "Giám sát so thực tế với kế hoạch, phân tích sai lệch và đề xuất hành động.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-k5",
+          "question": "Nhận định nào giải thích đúng về Kết thúc?",
+          "options": [
+            "Quản lý tích hợp kết nối các hoạt động và tác động giữa các phần của dự án.",
+            "Quản lý phạm vi làm rõ công việc cần thiết và kiểm soát thay đổi đối với công việc đó.",
+            "Kết thúc gồm nghiệm thu, bàn giao, đóng các cam kết và ghi nhận bài học.",
+            "Quản lý tiến độ dùng hoạt động, thời lượng, phụ thuộc và mốc để xây dựng lịch."
+          ],
+          "answer": "C",
+          "explain": "Kết thúc gồm nghiệm thu, bàn giao, đóng các cam kết và ghi nhận bài học.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-k6",
+          "question": "Nhận định nào giải thích đúng về Tích hợp?",
+          "options": [
+            "Quản lý phạm vi làm rõ công việc cần thiết và kiểm soát thay đổi đối với công việc đó.",
+            "Quản lý tiến độ dùng hoạt động, thời lượng, phụ thuộc và mốc để xây dựng lịch.",
+            "Quản lý chi phí ước lượng, lập ngân sách và theo dõi chi phí thực tế.",
+            "Quản lý tích hợp kết nối các hoạt động và tác động giữa các phần của dự án."
+          ],
+          "answer": "D",
+          "explain": "Quản lý tích hợp kết nối các hoạt động và tác động giữa các phần của dự án.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-k7",
+          "question": "Nhận định nào giải thích đúng về Phạm vi?",
+          "options": [
+            "Quản lý phạm vi làm rõ công việc cần thiết và kiểm soát thay đổi đối với công việc đó.",
+            "Quản lý tiến độ dùng hoạt động, thời lượng, phụ thuộc và mốc để xây dựng lịch.",
+            "Quản lý chi phí ước lượng, lập ngân sách và theo dõi chi phí thực tế.",
+            "Quản lý chất lượng đặt tiêu chuẩn, thực hiện hoạt động bảo đảm và kiểm soát kết quả."
+          ],
+          "answer": "A",
+          "explain": "Quản lý phạm vi làm rõ công việc cần thiết và kiểm soát thay đổi đối với công việc đó.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-k8",
+          "question": "Nhận định nào giải thích đúng về Tiến độ?",
+          "options": [
+            "Quản lý chi phí ước lượng, lập ngân sách và theo dõi chi phí thực tế.",
+            "Quản lý tiến độ dùng hoạt động, thời lượng, phụ thuộc và mốc để xây dựng lịch.",
+            "Quản lý chất lượng đặt tiêu chuẩn, thực hiện hoạt động bảo đảm và kiểm soát kết quả.",
+            "Quản lý rủi ro nhận diện, phân tích, phản ứng và theo dõi sự kiện bất định."
+          ],
+          "answer": "B",
+          "explain": "Quản lý tiến độ dùng hoạt động, thời lượng, phụ thuộc và mốc để xây dựng lịch.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-k9",
+          "question": "Nhận định nào giải thích đúng về Chi phí?",
+          "options": [
+            "Quản lý chất lượng đặt tiêu chuẩn, thực hiện hoạt động bảo đảm và kiểm soát kết quả.",
+            "Quản lý rủi ro nhận diện, phân tích, phản ứng và theo dõi sự kiện bất định.",
+            "Quản lý chi phí ước lượng, lập ngân sách và theo dõi chi phí thực tế.",
+            "Cách tiếp cận tuần tự thường tổ chức các giai đoạn nối tiếp và cần làm rõ đầu ra từng giai đoạn."
+          ],
+          "answer": "C",
+          "explain": "Quản lý chi phí ước lượng, lập ngân sách và theo dõi chi phí thực tế.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-k10",
+          "question": "Nhận định nào giải thích đúng về Chất lượng?",
+          "options": [
+            "Quản lý rủi ro nhận diện, phân tích, phản ứng và theo dõi sự kiện bất định.",
+            "Cách tiếp cận tuần tự thường tổ chức các giai đoạn nối tiếp và cần làm rõ đầu ra từng giai đoạn.",
+            "Cách tiếp cận linh hoạt tạo kết quả theo vòng lặp ngắn và điều chỉnh dựa trên phản hồi.",
+            "Quản lý chất lượng đặt tiêu chuẩn, thực hiện hoạt động bảo đảm và kiểm soát kết quả."
+          ],
+          "answer": "D",
+          "explain": "Quản lý chất lượng đặt tiêu chuẩn, thực hiện hoạt động bảo đảm và kiểm soát kết quả.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-k11",
+          "question": "Nhận định nào giải thích đúng về Rủi ro?",
+          "options": [
+            "Quản lý rủi ro nhận diện, phân tích, phản ứng và theo dõi sự kiện bất định.",
+            "Cách tiếp cận tuần tự thường tổ chức các giai đoạn nối tiếp và cần làm rõ đầu ra từng giai đoạn.",
+            "Cách tiếp cận linh hoạt tạo kết quả theo vòng lặp ngắn và điều chỉnh dựa trên phản hồi.",
+            "Có thể giữ mốc kinh doanh cố định đồng thời phát triển một phần giao diện qua các vòng lặp."
+          ],
+          "answer": "A",
+          "explain": "Quản lý rủi ro nhận diện, phân tích, phản ứng và theo dõi sự kiện bất định.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-k12",
+          "question": "Nhận định nào giải thích đúng về Waterfall?",
+          "options": [
+            "Cách tiếp cận linh hoạt tạo kết quả theo vòng lặp ngắn và điều chỉnh dựa trên phản hồi.",
+            "Cách tiếp cận tuần tự thường tổ chức các giai đoạn nối tiếp và cần làm rõ đầu ra từng giai đoạn.",
+            "Có thể giữ mốc kinh doanh cố định đồng thời phát triển một phần giao diện qua các vòng lặp.",
+            "Khởi động làm rõ lý do, mục tiêu cấp cao, sponsor và các bên liên quan."
+          ],
+          "answer": "B",
+          "explain": "Cách tiếp cận tuần tự thường tổ chức các giai đoạn nối tiếp và cần làm rõ đầu ra từng giai đoạn.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-k13",
+          "question": "Nhận định nào giải thích đúng về Agile?",
+          "options": [
+            "Có thể giữ mốc kinh doanh cố định đồng thời phát triển một phần giao diện qua các vòng lặp.",
+            "Khởi động làm rõ lý do, mục tiêu cấp cao, sponsor và các bên liên quan.",
+            "Cách tiếp cận linh hoạt tạo kết quả theo vòng lặp ngắn và điều chỉnh dựa trên phản hồi.",
+            "Lập kế hoạch xác định cách thực hiện, giám sát và kết thúc dự án, bao gồm phạm vi, lịch và nguồn lực."
+          ],
+          "answer": "C",
+          "explain": "Cách tiếp cận linh hoạt tạo kết quả theo vòng lặp ngắn và điều chỉnh dựa trên phản hồi.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-k14",
+          "question": "Nhận định nào giải thích đúng về Kết hợp?",
+          "options": [
+            "Khởi động làm rõ lý do, mục tiêu cấp cao, sponsor và các bên liên quan.",
+            "Lập kế hoạch xác định cách thực hiện, giám sát và kết thúc dự án, bao gồm phạm vi, lịch và nguồn lực.",
+            "Thực hiện phối hợp con người và nguồn lực để tạo ra sản phẩm bàn giao theo kế hoạch.",
+            "Có thể giữ mốc kinh doanh cố định đồng thời phát triển một phần giao diện qua các vòng lặp."
+          ],
+          "answer": "D",
+          "explain": "Có thể giữ mốc kinh doanh cố định đồng thời phát triển một phần giao diện qua các vòng lặp.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
         }
       ],
       "downloads": [
@@ -534,6 +898,279 @@ window.COURSE = {
           "answer": "D",
           "explain": "CPI=1,2 nhưng SPI=0,8. Chi phí và tiến độ có thể đi ngược chiều nhau.",
           "hint": "Tách dữ kiện khỏi kết luận. Đối chiếu với quy tắc hoặc công thức vừa học."
+        },
+        {
+          "id": "3-k1",
+          "question": "Nhận định nào giải thích đúng về Yêu cầu kinh doanh?",
+          "options": [
+            "Yêu cầu chức năng mô tả hệ thống cần làm gì, ví dụ đồng bộ trạng thái đơn.",
+            "Yêu cầu phi chức năng mô tả thuộc tính hoặc ràng buộc, ví dụ thời gian phản hồi.",
+            "Ma trận quyền lực và mức quan tâm hỗ trợ chọn cách tương tác với từng stakeholder.",
+            "Yêu cầu kinh doanh mô tả mục tiêu tổ chức muốn đạt, ví dụ giảm tỷ lệ hủy đơn."
+          ],
+          "answer": "D",
+          "explain": "Yêu cầu kinh doanh mô tả mục tiêu tổ chức muốn đạt, ví dụ giảm tỷ lệ hủy đơn.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k2",
+          "question": "Nhận định nào giải thích đúng về Yêu cầu chức năng?",
+          "options": [
+            "Yêu cầu chức năng mô tả hệ thống cần làm gì, ví dụ đồng bộ trạng thái đơn.",
+            "Yêu cầu phi chức năng mô tả thuộc tính hoặc ràng buộc, ví dụ thời gian phản hồi.",
+            "Ma trận quyền lực và mức quan tâm hỗ trợ chọn cách tương tác với từng stakeholder.",
+            "WBS phân rã phạm vi thành các thành phần nhỏ hơn, cuối cùng là các gói công việc có thể quản lý."
+          ],
+          "answer": "A",
+          "explain": "Yêu cầu chức năng mô tả hệ thống cần làm gì, ví dụ đồng bộ trạng thái đơn.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k3",
+          "question": "Nhận định nào giải thích đúng về Yêu cầu phi chức năng?",
+          "options": [
+            "Ma trận quyền lực và mức quan tâm hỗ trợ chọn cách tương tác với từng stakeholder.",
+            "Yêu cầu phi chức năng mô tả thuộc tính hoặc ràng buộc, ví dụ thời gian phản hồi.",
+            "WBS phân rã phạm vi thành các thành phần nhỏ hơn, cuối cùng là các gói công việc có thể quản lý.",
+            "Gói công việc là thành phần thấp nhất trong WBS, có thể ước lượng và giao trách nhiệm."
+          ],
+          "answer": "B",
+          "explain": "Yêu cầu phi chức năng mô tả thuộc tính hoặc ràng buộc, ví dụ thời gian phản hồi.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k4",
+          "question": "Nhận định nào giải thích đúng về Power Interest Grid?",
+          "options": [
+            "WBS phân rã phạm vi thành các thành phần nhỏ hơn, cuối cùng là các gói công việc có thể quản lý.",
+            "Gói công việc là thành phần thấp nhất trong WBS, có thể ước lượng và giao trách nhiệm.",
+            "Ma trận quyền lực và mức quan tâm hỗ trợ chọn cách tương tác với từng stakeholder.",
+            "Milestone đánh dấu sự kiện quan trọng và thường không có thời lượng."
+          ],
+          "answer": "C",
+          "explain": "Ma trận quyền lực và mức quan tâm hỗ trợ chọn cách tương tác với từng stakeholder.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k5",
+          "question": "Nhận định nào giải thích đúng về WBS?",
+          "options": [
+            "Gói công việc là thành phần thấp nhất trong WBS, có thể ước lượng và giao trách nhiệm.",
+            "Milestone đánh dấu sự kiện quan trọng và thường không có thời lượng.",
+            "Finish to Start nghĩa là hoạt động kế tiếp bắt đầu sau khi hoạt động trước hoàn thành.",
+            "WBS phân rã phạm vi thành các thành phần nhỏ hơn, cuối cùng là các gói công việc có thể quản lý."
+          ],
+          "answer": "D",
+          "explain": "WBS phân rã phạm vi thành các thành phần nhỏ hơn, cuối cùng là các gói công việc có thể quản lý.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k6",
+          "question": "Nhận định nào giải thích đúng về Gói công việc?",
+          "options": [
+            "Gói công việc là thành phần thấp nhất trong WBS, có thể ước lượng và giao trách nhiệm.",
+            "Milestone đánh dấu sự kiện quan trọng và thường không có thời lượng.",
+            "Finish to Start nghĩa là hoạt động kế tiếp bắt đầu sau khi hoạt động trước hoàn thành.",
+            "Analogous estimating dựa vào thông tin từ công việc hoặc dự án tương tự."
+          ],
+          "answer": "A",
+          "explain": "Gói công việc là thành phần thấp nhất trong WBS, có thể ước lượng và giao trách nhiệm.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k7",
+          "question": "Nhận định nào giải thích đúng về Milestone?",
+          "options": [
+            "Finish to Start nghĩa là hoạt động kế tiếp bắt đầu sau khi hoạt động trước hoàn thành.",
+            "Milestone đánh dấu sự kiện quan trọng và thường không có thời lượng.",
+            "Analogous estimating dựa vào thông tin từ công việc hoặc dự án tương tự.",
+            "Bottom-up estimating cộng các ước lượng chi tiết để hình thành tổng."
+          ],
+          "answer": "B",
+          "explain": "Milestone đánh dấu sự kiện quan trọng và thường không có thời lượng.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k8",
+          "question": "Nhận định nào giải thích đúng về Quan hệ Finish to Start?",
+          "options": [
+            "Analogous estimating dựa vào thông tin từ công việc hoặc dự án tương tự.",
+            "Bottom-up estimating cộng các ước lượng chi tiết để hình thành tổng.",
+            "Finish to Start nghĩa là hoạt động kế tiếp bắt đầu sau khi hoạt động trước hoàn thành.",
+            "Thời lượng PERT có trọng số được tính bằng lạc quan cộng bốn lần khả dĩ nhất cộng bi quan, rồi chia sáu."
+          ],
+          "answer": "C",
+          "explain": "Finish to Start nghĩa là hoạt động kế tiếp bắt đầu sau khi hoạt động trước hoàn thành.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k9",
+          "question": "Nhận định nào giải thích đúng về Ước lượng tương tự?",
+          "options": [
+            "Bottom-up estimating cộng các ước lượng chi tiết để hình thành tổng.",
+            "Thời lượng PERT có trọng số được tính bằng lạc quan cộng bốn lần khả dĩ nhất cộng bi quan, rồi chia sáu.",
+            "Đường găng là đường dài nhất qua mạng công việc theo giả định đã lập và quyết định thời gian sớm nhất.",
+            "Analogous estimating dựa vào thông tin từ công việc hoặc dự án tương tự."
+          ],
+          "answer": "D",
+          "explain": "Analogous estimating dựa vào thông tin từ công việc hoặc dự án tương tự.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k10",
+          "question": "Nhận định nào giải thích đúng về Ước lượng từ dưới lên?",
+          "options": [
+            "Bottom-up estimating cộng các ước lượng chi tiết để hình thành tổng.",
+            "Thời lượng PERT có trọng số được tính bằng lạc quan cộng bốn lần khả dĩ nhất cộng bi quan, rồi chia sáu.",
+            "Đường găng là đường dài nhất qua mạng công việc theo giả định đã lập và quyết định thời gian sớm nhất.",
+            "Forward pass tính thời điểm bắt đầu và kết thúc sớm từ đầu đến cuối mạng."
+          ],
+          "answer": "A",
+          "explain": "Bottom-up estimating cộng các ước lượng chi tiết để hình thành tổng.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k11",
+          "question": "Nhận định nào giải thích đúng về PERT?",
+          "options": [
+            "Đường găng là đường dài nhất qua mạng công việc theo giả định đã lập và quyết định thời gian sớm nhất.",
+            "Thời lượng PERT có trọng số được tính bằng lạc quan cộng bốn lần khả dĩ nhất cộng bi quan, rồi chia sáu.",
+            "Forward pass tính thời điểm bắt đầu và kết thúc sớm từ đầu đến cuối mạng.",
+            "Backward pass tính thời điểm muộn cho phép từ cuối mạng trở về đầu."
+          ],
+          "answer": "B",
+          "explain": "Thời lượng PERT có trọng số được tính bằng lạc quan cộng bốn lần khả dĩ nhất cộng bi quan, rồi chia sáu.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k12",
+          "question": "Nhận định nào giải thích đúng về Đường găng?",
+          "options": [
+            "Forward pass tính thời điểm bắt đầu và kết thúc sớm từ đầu đến cuối mạng.",
+            "Backward pass tính thời điểm muộn cho phép từ cuối mạng trở về đầu.",
+            "Đường găng là đường dài nhất qua mạng công việc theo giả định đã lập và quyết định thời gian sớm nhất.",
+            "Total float thể hiện độ linh hoạt của hoạt động trước khi làm chậm mốc kết thúc theo giả định lịch."
+          ],
+          "answer": "C",
+          "explain": "Đường găng là đường dài nhất qua mạng công việc theo giả định đã lập và quyết định thời gian sớm nhất.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k13",
+          "question": "Nhận định nào giải thích đúng về Forward pass?",
+          "options": [
+            "Backward pass tính thời điểm muộn cho phép từ cuối mạng trở về đầu.",
+            "Total float thể hiện độ linh hoạt của hoạt động trước khi làm chậm mốc kết thúc theo giả định lịch.",
+            "Planned Value là ngân sách tương ứng với phần công việc dự kiến hoàn thành tại thời điểm đo.",
+            "Forward pass tính thời điểm bắt đầu và kết thúc sớm từ đầu đến cuối mạng."
+          ],
+          "answer": "D",
+          "explain": "Forward pass tính thời điểm bắt đầu và kết thúc sớm từ đầu đến cuối mạng.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k14",
+          "question": "Nhận định nào giải thích đúng về Backward pass?",
+          "options": [
+            "Backward pass tính thời điểm muộn cho phép từ cuối mạng trở về đầu.",
+            "Total float thể hiện độ linh hoạt của hoạt động trước khi làm chậm mốc kết thúc theo giả định lịch.",
+            "Planned Value là ngân sách tương ứng với phần công việc dự kiến hoàn thành tại thời điểm đo.",
+            "Earned Value là giá trị theo ngân sách của phần công việc thực tế đã hoàn thành."
+          ],
+          "answer": "A",
+          "explain": "Backward pass tính thời điểm muộn cho phép từ cuối mạng trở về đầu.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k15",
+          "question": "Nhận định nào giải thích đúng về Float?",
+          "options": [
+            "Planned Value là ngân sách tương ứng với phần công việc dự kiến hoàn thành tại thời điểm đo.",
+            "Total float thể hiện độ linh hoạt của hoạt động trước khi làm chậm mốc kết thúc theo giả định lịch.",
+            "Earned Value là giá trị theo ngân sách của phần công việc thực tế đã hoàn thành.",
+            "Actual Cost là chi phí thực tế đã phát sinh cho công việc tại thời điểm đo."
+          ],
+          "answer": "B",
+          "explain": "Total float thể hiện độ linh hoạt của hoạt động trước khi làm chậm mốc kết thúc theo giả định lịch.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k16",
+          "question": "Nhận định nào giải thích đúng về PV?",
+          "options": [
+            "Earned Value là giá trị theo ngân sách của phần công việc thực tế đã hoàn thành.",
+            "Actual Cost là chi phí thực tế đã phát sinh cho công việc tại thời điểm đo.",
+            "Planned Value là ngân sách tương ứng với phần công việc dự kiến hoàn thành tại thời điểm đo.",
+            "CPI bằng EV chia AC. Dưới một cho thấy giá trị đạt được thấp hơn chi phí đã bỏ ra."
+          ],
+          "answer": "C",
+          "explain": "Planned Value là ngân sách tương ứng với phần công việc dự kiến hoàn thành tại thời điểm đo.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k17",
+          "question": "Nhận định nào giải thích đúng về EV?",
+          "options": [
+            "Actual Cost là chi phí thực tế đã phát sinh cho công việc tại thời điểm đo.",
+            "CPI bằng EV chia AC. Dưới một cho thấy giá trị đạt được thấp hơn chi phí đã bỏ ra.",
+            "SPI bằng EV chia PV. Dưới một cho thấy giá trị hoàn thành thấp hơn giá trị dự kiến theo lịch.",
+            "Earned Value là giá trị theo ngân sách của phần công việc thực tế đã hoàn thành."
+          ],
+          "answer": "D",
+          "explain": "Earned Value là giá trị theo ngân sách của phần công việc thực tế đã hoàn thành.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k18",
+          "question": "Nhận định nào giải thích đúng về AC?",
+          "options": [
+            "Actual Cost là chi phí thực tế đã phát sinh cho công việc tại thời điểm đo.",
+            "CPI bằng EV chia AC. Dưới một cho thấy giá trị đạt được thấp hơn chi phí đã bỏ ra.",
+            "SPI bằng EV chia PV. Dưới một cho thấy giá trị hoàn thành thấp hơn giá trị dự kiến theo lịch.",
+            "Nhật ký rủi ro ghi sự kiện, khả năng, tác động, chủ sở hữu và phản ứng theo dõi."
+          ],
+          "answer": "A",
+          "explain": "Actual Cost là chi phí thực tế đã phát sinh cho công việc tại thời điểm đo.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k19",
+          "question": "Nhận định nào giải thích đúng về CPI?",
+          "options": [
+            "SPI bằng EV chia PV. Dưới một cho thấy giá trị hoàn thành thấp hơn giá trị dự kiến theo lịch.",
+            "CPI bằng EV chia AC. Dưới một cho thấy giá trị đạt được thấp hơn chi phí đã bỏ ra.",
+            "Nhật ký rủi ro ghi sự kiện, khả năng, tác động, chủ sở hữu và phản ứng theo dõi.",
+            "Yêu cầu kinh doanh mô tả mục tiêu tổ chức muốn đạt, ví dụ giảm tỷ lệ hủy đơn."
+          ],
+          "answer": "B",
+          "explain": "CPI bằng EV chia AC. Dưới một cho thấy giá trị đạt được thấp hơn chi phí đã bỏ ra.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k20",
+          "question": "Nhận định nào giải thích đúng về SPI?",
+          "options": [
+            "Nhật ký rủi ro ghi sự kiện, khả năng, tác động, chủ sở hữu và phản ứng theo dõi.",
+            "Yêu cầu kinh doanh mô tả mục tiêu tổ chức muốn đạt, ví dụ giảm tỷ lệ hủy đơn.",
+            "SPI bằng EV chia PV. Dưới một cho thấy giá trị hoàn thành thấp hơn giá trị dự kiến theo lịch.",
+            "Yêu cầu chức năng mô tả hệ thống cần làm gì, ví dụ đồng bộ trạng thái đơn."
+          ],
+          "answer": "C",
+          "explain": "SPI bằng EV chia PV. Dưới một cho thấy giá trị hoàn thành thấp hơn giá trị dự kiến theo lịch.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-k21",
+          "question": "Nhận định nào giải thích đúng về Risk register?",
+          "options": [
+            "Yêu cầu kinh doanh mô tả mục tiêu tổ chức muốn đạt, ví dụ giảm tỷ lệ hủy đơn.",
+            "Yêu cầu chức năng mô tả hệ thống cần làm gì, ví dụ đồng bộ trạng thái đơn.",
+            "Yêu cầu phi chức năng mô tả thuộc tính hoặc ràng buộc, ví dụ thời gian phản hồi.",
+            "Nhật ký rủi ro ghi sự kiện, khả năng, tác động, chủ sở hữu và phản ứng theo dõi."
+          ],
+          "answer": "D",
+          "explain": "Nhật ký rủi ro ghi sự kiện, khả năng, tác động, chủ sở hữu và phản ứng theo dõi.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
         }
       ],
       "downloads": [
@@ -706,6 +1343,227 @@ window.COURSE = {
           "answer": "C",
           "explain": "Mức hoàn thành phải theo tiêu chí nhất quán, không theo cảm giác sắp xong.",
           "hint": "Tách dữ kiện khỏi kết luận. Đối chiếu với quy tắc hoặc công thức vừa học."
+        },
+        {
+          "id": "4-k1",
+          "question": "Nhận định nào giải thích đúng về Cross functional?",
+          "options": [
+            "Nhóm liên chức năng kết hợp các kỹ năng khác nhau cần thiết để tạo kết quả.",
+            "Agile đề cao giao giá trị sớm, hợp tác, phản hồi và thích ứng khi học được thông tin mới.",
+            "Product Owner chịu trách nhiệm tối ưu giá trị và quản lý thứ tự Product Backlog.",
+            "Scrum Master giúp mọi người hiểu và thực hành Scrum, đồng thời hỗ trợ xử lý trở ngại."
+          ],
+          "answer": "A",
+          "explain": "Nhóm liên chức năng kết hợp các kỹ năng khác nhau cần thiết để tạo kết quả.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k2",
+          "question": "Nhận định nào giải thích đúng về Agile?",
+          "options": [
+            "Product Owner chịu trách nhiệm tối ưu giá trị và quản lý thứ tự Product Backlog.",
+            "Agile đề cao giao giá trị sớm, hợp tác, phản hồi và thích ứng khi học được thông tin mới.",
+            "Scrum Master giúp mọi người hiểu và thực hành Scrum, đồng thời hỗ trợ xử lý trở ngại.",
+            "Developers tạo Increment và điều chỉnh kế hoạch thực hiện hướng tới Sprint Goal."
+          ],
+          "answer": "B",
+          "explain": "Agile đề cao giao giá trị sớm, hợp tác, phản hồi và thích ứng khi học được thông tin mới.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k3",
+          "question": "Nhận định nào giải thích đúng về Product Owner?",
+          "options": [
+            "Scrum Master giúp mọi người hiểu và thực hành Scrum, đồng thời hỗ trợ xử lý trở ngại.",
+            "Developers tạo Increment và điều chỉnh kế hoạch thực hiện hướng tới Sprint Goal.",
+            "Product Owner chịu trách nhiệm tối ưu giá trị và quản lý thứ tự Product Backlog.",
+            "Product Backlog là danh sách có thứ tự các nội dung cần thiết để cải thiện sản phẩm."
+          ],
+          "answer": "C",
+          "explain": "Product Owner chịu trách nhiệm tối ưu giá trị và quản lý thứ tự Product Backlog.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k4",
+          "question": "Nhận định nào giải thích đúng về Scrum Master?",
+          "options": [
+            "Developers tạo Increment và điều chỉnh kế hoạch thực hiện hướng tới Sprint Goal.",
+            "Product Backlog là danh sách có thứ tự các nội dung cần thiết để cải thiện sản phẩm.",
+            "Sprint Backlog gồm Sprint Goal, các mục được chọn và kế hoạch thực hiện của Developers.",
+            "Scrum Master giúp mọi người hiểu và thực hành Scrum, đồng thời hỗ trợ xử lý trở ngại."
+          ],
+          "answer": "D",
+          "explain": "Scrum Master giúp mọi người hiểu và thực hành Scrum, đồng thời hỗ trợ xử lý trở ngại.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k5",
+          "question": "Nhận định nào giải thích đúng về Developers?",
+          "options": [
+            "Developers tạo Increment và điều chỉnh kế hoạch thực hiện hướng tới Sprint Goal.",
+            "Product Backlog là danh sách có thứ tự các nội dung cần thiết để cải thiện sản phẩm.",
+            "Sprint Backlog gồm Sprint Goal, các mục được chọn và kế hoạch thực hiện của Developers.",
+            "Increment là bước tiến cụ thể tới Product Goal và cần đáp ứng Definition of Done."
+          ],
+          "answer": "A",
+          "explain": "Developers tạo Increment và điều chỉnh kế hoạch thực hiện hướng tới Sprint Goal.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k6",
+          "question": "Nhận định nào giải thích đúng về Product Backlog?",
+          "options": [
+            "Sprint Backlog gồm Sprint Goal, các mục được chọn và kế hoạch thực hiện của Developers.",
+            "Product Backlog là danh sách có thứ tự các nội dung cần thiết để cải thiện sản phẩm.",
+            "Increment là bước tiến cụ thể tới Product Goal và cần đáp ứng Definition of Done.",
+            "Sprint Planning xác định vì sao Sprint có giá trị, chọn việc và lập kế hoạch thực hiện."
+          ],
+          "answer": "B",
+          "explain": "Product Backlog là danh sách có thứ tự các nội dung cần thiết để cải thiện sản phẩm.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k7",
+          "question": "Nhận định nào giải thích đúng về Sprint Backlog?",
+          "options": [
+            "Increment là bước tiến cụ thể tới Product Goal và cần đáp ứng Definition of Done.",
+            "Sprint Planning xác định vì sao Sprint có giá trị, chọn việc và lập kế hoạch thực hiện.",
+            "Sprint Backlog gồm Sprint Goal, các mục được chọn và kế hoạch thực hiện của Developers.",
+            "Daily Scrum giúp Developers kiểm tra tiến độ hướng tới Sprint Goal và điều chỉnh kế hoạch."
+          ],
+          "answer": "C",
+          "explain": "Sprint Backlog gồm Sprint Goal, các mục được chọn và kế hoạch thực hiện của Developers.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k8",
+          "question": "Nhận định nào giải thích đúng về Increment?",
+          "options": [
+            "Sprint Planning xác định vì sao Sprint có giá trị, chọn việc và lập kế hoạch thực hiện.",
+            "Daily Scrum giúp Developers kiểm tra tiến độ hướng tới Sprint Goal và điều chỉnh kế hoạch.",
+            "Sprint Review kiểm tra Increment cùng stakeholder và xem xét các điều chỉnh tiếp theo.",
+            "Increment là bước tiến cụ thể tới Product Goal và cần đáp ứng Definition of Done."
+          ],
+          "answer": "D",
+          "explain": "Increment là bước tiến cụ thể tới Product Goal và cần đáp ứng Definition of Done.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k9",
+          "question": "Nhận định nào giải thích đúng về Sprint Planning?",
+          "options": [
+            "Sprint Planning xác định vì sao Sprint có giá trị, chọn việc và lập kế hoạch thực hiện.",
+            "Daily Scrum giúp Developers kiểm tra tiến độ hướng tới Sprint Goal và điều chỉnh kế hoạch.",
+            "Sprint Review kiểm tra Increment cùng stakeholder và xem xét các điều chỉnh tiếp theo.",
+            "Retrospective tập trung cải tiến cách nhóm làm việc, bao gồm tương tác và quy trình."
+          ],
+          "answer": "A",
+          "explain": "Sprint Planning xác định vì sao Sprint có giá trị, chọn việc và lập kế hoạch thực hiện.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k10",
+          "question": "Nhận định nào giải thích đúng về Daily Scrum?",
+          "options": [
+            "Sprint Review kiểm tra Increment cùng stakeholder và xem xét các điều chỉnh tiếp theo.",
+            "Daily Scrum giúp Developers kiểm tra tiến độ hướng tới Sprint Goal và điều chỉnh kế hoạch.",
+            "Retrospective tập trung cải tiến cách nhóm làm việc, bao gồm tương tác và quy trình.",
+            "Definition of Done là mô tả chính thức về trạng thái khi Increment đáp ứng yêu cầu chất lượng."
+          ],
+          "answer": "B",
+          "explain": "Daily Scrum giúp Developers kiểm tra tiến độ hướng tới Sprint Goal và điều chỉnh kế hoạch.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k11",
+          "question": "Nhận định nào giải thích đúng về Sprint Review?",
+          "options": [
+            "Retrospective tập trung cải tiến cách nhóm làm việc, bao gồm tương tác và quy trình.",
+            "Definition of Done là mô tả chính thức về trạng thái khi Increment đáp ứng yêu cầu chất lượng.",
+            "Sprint Review kiểm tra Increment cùng stakeholder và xem xét các điều chỉnh tiếp theo.",
+            "Story point là thước đo tương đối do nhóm dùng để ước lượng công việc, không phải số giờ cố định."
+          ],
+          "answer": "C",
+          "explain": "Sprint Review kiểm tra Increment cùng stakeholder và xem xét các điều chỉnh tiếp theo.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k12",
+          "question": "Nhận định nào giải thích đúng về Sprint Retrospective?",
+          "options": [
+            "Definition of Done là mô tả chính thức về trạng thái khi Increment đáp ứng yêu cầu chất lượng.",
+            "Story point là thước đo tương đối do nhóm dùng để ước lượng công việc, không phải số giờ cố định.",
+            "Burndown thể hiện lượng công việc còn lại theo thời gian để nhóm quan sát xu hướng.",
+            "Retrospective tập trung cải tiến cách nhóm làm việc, bao gồm tương tác và quy trình."
+          ],
+          "answer": "D",
+          "explain": "Retrospective tập trung cải tiến cách nhóm làm việc, bao gồm tương tác và quy trình.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k13",
+          "question": "Nhận định nào giải thích đúng về Definition of Done?",
+          "options": [
+            "Definition of Done là mô tả chính thức về trạng thái khi Increment đáp ứng yêu cầu chất lượng.",
+            "Story point là thước đo tương đối do nhóm dùng để ước lượng công việc, không phải số giờ cố định.",
+            "Burndown thể hiện lượng công việc còn lại theo thời gian để nhóm quan sát xu hướng.",
+            "Bảng Kanban trực quan hóa trạng thái công việc và giúp nhận diện nơi việc bị dồn ứ."
+          ],
+          "answer": "A",
+          "explain": "Definition of Done là mô tả chính thức về trạng thái khi Increment đáp ứng yêu cầu chất lượng.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k14",
+          "question": "Nhận định nào giải thích đúng về Story point?",
+          "options": [
+            "Burndown thể hiện lượng công việc còn lại theo thời gian để nhóm quan sát xu hướng.",
+            "Story point là thước đo tương đối do nhóm dùng để ước lượng công việc, không phải số giờ cố định.",
+            "Bảng Kanban trực quan hóa trạng thái công việc và giúp nhận diện nơi việc bị dồn ứ.",
+            "Giới hạn công việc đang làm giúp nhóm tập trung hoàn thành và làm lộ điểm nghẽn."
+          ],
+          "answer": "B",
+          "explain": "Story point là thước đo tương đối do nhóm dùng để ước lượng công việc, không phải số giờ cố định.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k15",
+          "question": "Nhận định nào giải thích đúng về Burndown?",
+          "options": [
+            "Bảng Kanban trực quan hóa trạng thái công việc và giúp nhận diện nơi việc bị dồn ứ.",
+            "Giới hạn công việc đang làm giúp nhóm tập trung hoàn thành và làm lộ điểm nghẽn.",
+            "Burndown thể hiện lượng công việc còn lại theo thời gian để nhóm quan sát xu hướng.",
+            "Nhóm liên chức năng kết hợp các kỹ năng khác nhau cần thiết để tạo kết quả."
+          ],
+          "answer": "C",
+          "explain": "Burndown thể hiện lượng công việc còn lại theo thời gian để nhóm quan sát xu hướng.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k16",
+          "question": "Nhận định nào giải thích đúng về Kanban board?",
+          "options": [
+            "Giới hạn công việc đang làm giúp nhóm tập trung hoàn thành và làm lộ điểm nghẽn.",
+            "Nhóm liên chức năng kết hợp các kỹ năng khác nhau cần thiết để tạo kết quả.",
+            "Agile đề cao giao giá trị sớm, hợp tác, phản hồi và thích ứng khi học được thông tin mới.",
+            "Bảng Kanban trực quan hóa trạng thái công việc và giúp nhận diện nơi việc bị dồn ứ."
+          ],
+          "answer": "D",
+          "explain": "Bảng Kanban trực quan hóa trạng thái công việc và giúp nhận diện nơi việc bị dồn ứ.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-k17",
+          "question": "Nhận định nào giải thích đúng về Work in progress?",
+          "options": [
+            "Giới hạn công việc đang làm giúp nhóm tập trung hoàn thành và làm lộ điểm nghẽn.",
+            "Nhóm liên chức năng kết hợp các kỹ năng khác nhau cần thiết để tạo kết quả.",
+            "Agile đề cao giao giá trị sớm, hợp tác, phản hồi và thích ứng khi học được thông tin mới.",
+            "Product Owner chịu trách nhiệm tối ưu giá trị và quản lý thứ tự Product Backlog."
+          ],
+          "answer": "A",
+          "explain": "Giới hạn công việc đang làm giúp nhóm tập trung hoàn thành và làm lộ điểm nghẽn.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
         }
       ],
       "downloads": [
@@ -878,6 +1736,188 @@ window.COURSE = {
           "answer": "D",
           "explain": "Traffic tăng không đảm bảo tỷ lệ chuyển đổi tốt. Funnel cho biết bước nào cần điều tra.",
           "hint": "Tách dữ kiện khỏi kết luận. Đối chiếu với quy tắc hoặc công thức vừa học."
+        },
+        {
+          "id": "5-k1",
+          "question": "Nhận định nào giải thích đúng về Baseline?",
+          "options": [
+            "KPI là chỉ số đo kết quả theo mục tiêu, cần định nghĩa rõ cách tính và kỳ đo.",
+            "Baseline là phiên bản kế hoạch đã duyệt dùng làm cơ sở so sánh và kiểm soát thay đổi.",
+            "Tỷ lệ chuyển đổi được tính theo số chuyển đổi chia cho mẫu số được chọn và nhân một trăm phần trăm.",
+            "ROAS là doanh thu được quy cho quảng cáo chia chi phí quảng cáo theo phạm vi đo."
+          ],
+          "answer": "B",
+          "explain": "Baseline là phiên bản kế hoạch đã duyệt dùng làm cơ sở so sánh và kiểm soát thay đổi.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-k2",
+          "question": "Nhận định nào giải thích đúng về KPI?",
+          "options": [
+            "Tỷ lệ chuyển đổi được tính theo số chuyển đổi chia cho mẫu số được chọn và nhân một trăm phần trăm.",
+            "ROAS là doanh thu được quy cho quảng cáo chia chi phí quảng cáo theo phạm vi đo.",
+            "KPI là chỉ số đo kết quả theo mục tiêu, cần định nghĩa rõ cách tính và kỳ đo.",
+            "CAC là chi phí thu hút khách hàng chia số khách mới trong cùng phạm vi đo."
+          ],
+          "answer": "C",
+          "explain": "KPI là chỉ số đo kết quả theo mục tiêu, cần định nghĩa rõ cách tính và kỳ đo.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-k3",
+          "question": "Nhận định nào giải thích đúng về Conversion rate?",
+          "options": [
+            "ROAS là doanh thu được quy cho quảng cáo chia chi phí quảng cáo theo phạm vi đo.",
+            "CAC là chi phí thu hút khách hàng chia số khách mới trong cùng phạm vi đo.",
+            "Dashboard tập hợp thông tin cần theo dõi để phát hiện xu hướng và hỗ trợ quyết định.",
+            "Tỷ lệ chuyển đổi được tính theo số chuyển đổi chia cho mẫu số được chọn và nhân một trăm phần trăm."
+          ],
+          "answer": "D",
+          "explain": "Tỷ lệ chuyển đổi được tính theo số chuyển đổi chia cho mẫu số được chọn và nhân một trăm phần trăm.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-k4",
+          "question": "Nhận định nào giải thích đúng về ROAS?",
+          "options": [
+            "ROAS là doanh thu được quy cho quảng cáo chia chi phí quảng cáo theo phạm vi đo.",
+            "CAC là chi phí thu hút khách hàng chia số khách mới trong cùng phạm vi đo.",
+            "Dashboard tập hợp thông tin cần theo dõi để phát hiện xu hướng và hỗ trợ quyết định.",
+            "Biểu đồ đường thường hữu ích để quan sát xu hướng của chỉ số qua thời gian."
+          ],
+          "answer": "A",
+          "explain": "ROAS là doanh thu được quy cho quảng cáo chia chi phí quảng cáo theo phạm vi đo.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-k5",
+          "question": "Nhận định nào giải thích đúng về CAC?",
+          "options": [
+            "Dashboard tập hợp thông tin cần theo dõi để phát hiện xu hướng và hỗ trợ quyết định.",
+            "CAC là chi phí thu hút khách hàng chia số khách mới trong cùng phạm vi đo.",
+            "Biểu đồ đường thường hữu ích để quan sát xu hướng của chỉ số qua thời gian.",
+            "Biểu đồ cột thường phù hợp để so sánh các nhóm hoặc kỳ đo."
+          ],
+          "answer": "B",
+          "explain": "CAC là chi phí thu hút khách hàng chia số khách mới trong cùng phạm vi đo.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-k6",
+          "question": "Nhận định nào giải thích đúng về Dashboard?",
+          "options": [
+            "Biểu đồ đường thường hữu ích để quan sát xu hướng của chỉ số qua thời gian.",
+            "Biểu đồ cột thường phù hợp để so sánh các nhóm hoặc kỳ đo.",
+            "Dashboard tập hợp thông tin cần theo dõi để phát hiện xu hướng và hỗ trợ quyết định.",
+            "Funnel cho thấy số lượng hoặc tỷ lệ qua các bước của hành trình chuyển đổi."
+          ],
+          "answer": "C",
+          "explain": "Dashboard tập hợp thông tin cần theo dõi để phát hiện xu hướng và hỗ trợ quyết định.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-k7",
+          "question": "Nhận định nào giải thích đúng về Biểu đồ đường?",
+          "options": [
+            "Biểu đồ cột thường phù hợp để so sánh các nhóm hoặc kỳ đo.",
+            "Funnel cho thấy số lượng hoặc tỷ lệ qua các bước của hành trình chuyển đổi.",
+            "Issue là vấn đề đã xảy ra và cần được giao người xử lý.",
+            "Biểu đồ đường thường hữu ích để quan sát xu hướng của chỉ số qua thời gian."
+          ],
+          "answer": "D",
+          "explain": "Biểu đồ đường thường hữu ích để quan sát xu hướng của chỉ số qua thời gian.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-k8",
+          "question": "Nhận định nào giải thích đúng về Biểu đồ cột?",
+          "options": [
+            "Biểu đồ cột thường phù hợp để so sánh các nhóm hoặc kỳ đo.",
+            "Funnel cho thấy số lượng hoặc tỷ lệ qua các bước của hành trình chuyển đổi.",
+            "Issue là vấn đề đã xảy ra và cần được giao người xử lý.",
+            "Risk là sự kiện hoặc điều kiện bất định có thể tác động đến mục tiêu nếu xảy ra."
+          ],
+          "answer": "A",
+          "explain": "Biểu đồ cột thường phù hợp để so sánh các nhóm hoặc kỳ đo.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-k9",
+          "question": "Nhận định nào giải thích đúng về Funnel?",
+          "options": [
+            "Issue là vấn đề đã xảy ra và cần được giao người xử lý.",
+            "Funnel cho thấy số lượng hoặc tỷ lệ qua các bước của hành trình chuyển đổi.",
+            "Risk là sự kiện hoặc điều kiện bất định có thể tác động đến mục tiêu nếu xảy ra.",
+            "Yêu cầu thay đổi cần đánh giá tác động và phê duyệt theo cơ chế quản trị trước khi đổi baseline."
+          ],
+          "answer": "B",
+          "explain": "Funnel cho thấy số lượng hoặc tỷ lệ qua các bước của hành trình chuyển đổi.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-k10",
+          "question": "Nhận định nào giải thích đúng về Issue?",
+          "options": [
+            "Risk là sự kiện hoặc điều kiện bất định có thể tác động đến mục tiêu nếu xảy ra.",
+            "Yêu cầu thay đổi cần đánh giá tác động và phê duyệt theo cơ chế quản trị trước khi đổi baseline.",
+            "Issue là vấn đề đã xảy ra và cần được giao người xử lý.",
+            "Một người bị giao đồng thời vượt năng lực khả dụng cần được xem xét điều chỉnh lịch hoặc phân công."
+          ],
+          "answer": "C",
+          "explain": "Issue là vấn đề đã xảy ra và cần được giao người xử lý.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-k11",
+          "question": "Nhận định nào giải thích đúng về Risk?",
+          "options": [
+            "Yêu cầu thay đổi cần đánh giá tác động và phê duyệt theo cơ chế quản trị trước khi đổi baseline.",
+            "Một người bị giao đồng thời vượt năng lực khả dụng cần được xem xét điều chỉnh lịch hoặc phân công.",
+            "Làm thêm kéo dài, lỗi tăng và kiệt sức là dấu hiệu cần xem xét tải công việc và điều kiện làm việc.",
+            "Risk là sự kiện hoặc điều kiện bất định có thể tác động đến mục tiêu nếu xảy ra."
+          ],
+          "answer": "D",
+          "explain": "Risk là sự kiện hoặc điều kiện bất định có thể tác động đến mục tiêu nếu xảy ra.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-k12",
+          "question": "Nhận định nào giải thích đúng về Yêu cầu thay đổi?",
+          "options": [
+            "Yêu cầu thay đổi cần đánh giá tác động và phê duyệt theo cơ chế quản trị trước khi đổi baseline.",
+            "Một người bị giao đồng thời vượt năng lực khả dụng cần được xem xét điều chỉnh lịch hoặc phân công.",
+            "Làm thêm kéo dài, lỗi tăng và kiệt sức là dấu hiệu cần xem xét tải công việc và điều kiện làm việc.",
+            "Baseline là phiên bản kế hoạch đã duyệt dùng làm cơ sở so sánh và kiểm soát thay đổi."
+          ],
+          "answer": "A",
+          "explain": "Yêu cầu thay đổi cần đánh giá tác động và phê duyệt theo cơ chế quản trị trước khi đổi baseline.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-k13",
+          "question": "Nhận định nào giải thích đúng về Quá tải nguồn lực?",
+          "options": [
+            "Làm thêm kéo dài, lỗi tăng và kiệt sức là dấu hiệu cần xem xét tải công việc và điều kiện làm việc.",
+            "Một người bị giao đồng thời vượt năng lực khả dụng cần được xem xét điều chỉnh lịch hoặc phân công.",
+            "Baseline là phiên bản kế hoạch đã duyệt dùng làm cơ sở so sánh và kiểm soát thay đổi.",
+            "KPI là chỉ số đo kết quả theo mục tiêu, cần định nghĩa rõ cách tính và kỳ đo."
+          ],
+          "answer": "B",
+          "explain": "Một người bị giao đồng thời vượt năng lực khả dụng cần được xem xét điều chỉnh lịch hoặc phân công.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-k14",
+          "question": "Nhận định nào giải thích đúng về Burnout?",
+          "options": [
+            "Baseline là phiên bản kế hoạch đã duyệt dùng làm cơ sở so sánh và kiểm soát thay đổi.",
+            "KPI là chỉ số đo kết quả theo mục tiêu, cần định nghĩa rõ cách tính và kỳ đo.",
+            "Làm thêm kéo dài, lỗi tăng và kiệt sức là dấu hiệu cần xem xét tải công việc và điều kiện làm việc.",
+            "Tỷ lệ chuyển đổi được tính theo số chuyển đổi chia cho mẫu số được chọn và nhân một trăm phần trăm."
+          ],
+          "answer": "C",
+          "explain": "Làm thêm kéo dài, lỗi tăng và kiệt sức là dấu hiệu cần xem xét tải công việc và điều kiện làm việc.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
         }
       ],
       "downloads": [
@@ -1050,6 +2090,188 @@ window.COURSE = {
           "answer": "A",
           "explain": "Norming xây cách làm chung sau xung đột ban đầu.",
           "hint": "Tách dữ kiện khỏi kết luận. Đối chiếu với quy tắc hoặc công thức vừa học."
+        },
+        {
+          "id": "6-k1",
+          "question": "Nhận định nào giải thích đúng về Kế hoạch nhân lực?",
+          "options": [
+            "R là người thực hiện công việc hoặc tạo kết quả theo phân công.",
+            "A là người chịu trách nhiệm cuối cùng về kết quả hoặc quyết định của đầu việc.",
+            "Kế hoạch nhân lực xác định vai trò, kỹ năng, trách nhiệm và thời điểm cần người.",
+            "C là người được tham vấn và trao đổi hai chiều trước hoặc trong quá trình xử lý."
+          ],
+          "answer": "C",
+          "explain": "Kế hoạch nhân lực xác định vai trò, kỹ năng, trách nhiệm và thời điểm cần người.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-k2",
+          "question": "Nhận định nào giải thích đúng về RACI Responsible?",
+          "options": [
+            "A là người chịu trách nhiệm cuối cùng về kết quả hoặc quyết định của đầu việc.",
+            "C là người được tham vấn và trao đổi hai chiều trước hoặc trong quá trình xử lý.",
+            "I là người cần được thông báo về tiến triển hoặc kết quả.",
+            "R là người thực hiện công việc hoặc tạo kết quả theo phân công."
+          ],
+          "answer": "D",
+          "explain": "R là người thực hiện công việc hoặc tạo kết quả theo phân công.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-k3",
+          "question": "Nhận định nào giải thích đúng về RACI Accountable?",
+          "options": [
+            "A là người chịu trách nhiệm cuối cùng về kết quả hoặc quyết định của đầu việc.",
+            "C là người được tham vấn và trao đổi hai chiều trước hoặc trong quá trình xử lý.",
+            "I là người cần được thông báo về tiến triển hoặc kết quả.",
+            "Forming là giai đoạn nhóm làm quen và tìm hiểu mục tiêu, vai trò."
+          ],
+          "answer": "A",
+          "explain": "A là người chịu trách nhiệm cuối cùng về kết quả hoặc quyết định của đầu việc.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-k4",
+          "question": "Nhận định nào giải thích đúng về RACI Consulted?",
+          "options": [
+            "I là người cần được thông báo về tiến triển hoặc kết quả.",
+            "C là người được tham vấn và trao đổi hai chiều trước hoặc trong quá trình xử lý.",
+            "Forming là giai đoạn nhóm làm quen và tìm hiểu mục tiêu, vai trò.",
+            "Storming thường có va chạm về cách làm, vai trò và kỳ vọng."
+          ],
+          "answer": "B",
+          "explain": "C là người được tham vấn và trao đổi hai chiều trước hoặc trong quá trình xử lý.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-k5",
+          "question": "Nhận định nào giải thích đúng về RACI Informed?",
+          "options": [
+            "Forming là giai đoạn nhóm làm quen và tìm hiểu mục tiêu, vai trò.",
+            "Storming thường có va chạm về cách làm, vai trò và kỳ vọng.",
+            "I là người cần được thông báo về tiến triển hoặc kết quả.",
+            "Norming hình thành quy tắc chung và cách phối hợp được chấp nhận."
+          ],
+          "answer": "C",
+          "explain": "I là người cần được thông báo về tiến triển hoặc kết quả.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-k6",
+          "question": "Nhận định nào giải thích đúng về Forming?",
+          "options": [
+            "Storming thường có va chạm về cách làm, vai trò và kỳ vọng.",
+            "Norming hình thành quy tắc chung và cách phối hợp được chấp nhận.",
+            "Performing thể hiện sự phối hợp hiệu quả hướng đến mục tiêu chung.",
+            "Forming là giai đoạn nhóm làm quen và tìm hiểu mục tiêu, vai trò."
+          ],
+          "answer": "D",
+          "explain": "Forming là giai đoạn nhóm làm quen và tìm hiểu mục tiêu, vai trò.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-k7",
+          "question": "Nhận định nào giải thích đúng về Storming?",
+          "options": [
+            "Storming thường có va chạm về cách làm, vai trò và kỳ vọng.",
+            "Norming hình thành quy tắc chung và cách phối hợp được chấp nhận.",
+            "Performing thể hiện sự phối hợp hiệu quả hướng đến mục tiêu chung.",
+            "Adjourning là giai đoạn kết thúc, bàn giao và giải tán hoặc chuyển đổi nhóm."
+          ],
+          "answer": "A",
+          "explain": "Storming thường có va chạm về cách làm, vai trò và kỳ vọng.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-k8",
+          "question": "Nhận định nào giải thích đúng về Norming?",
+          "options": [
+            "Performing thể hiện sự phối hợp hiệu quả hướng đến mục tiêu chung.",
+            "Norming hình thành quy tắc chung và cách phối hợp được chấp nhận.",
+            "Adjourning là giai đoạn kết thúc, bàn giao và giải tán hoặc chuyển đổi nhóm.",
+            "Phản hồi hữu ích nêu hành vi quan sát, tác động và bước cải thiện có thể thực hiện."
+          ],
+          "answer": "B",
+          "explain": "Norming hình thành quy tắc chung và cách phối hợp được chấp nhận.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-k9",
+          "question": "Nhận định nào giải thích đúng về Performing?",
+          "options": [
+            "Adjourning là giai đoạn kết thúc, bàn giao và giải tán hoặc chuyển đổi nhóm.",
+            "Phản hồi hữu ích nêu hành vi quan sát, tác động và bước cải thiện có thể thực hiện.",
+            "Performing thể hiện sự phối hợp hiệu quả hướng đến mục tiêu chung.",
+            "Cộng tác làm rõ lợi ích của các bên để tìm giải pháp phù hợp khi có điều kiện."
+          ],
+          "answer": "C",
+          "explain": "Performing thể hiện sự phối hợp hiệu quả hướng đến mục tiêu chung.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-k10",
+          "question": "Nhận định nào giải thích đúng về Adjourning?",
+          "options": [
+            "Phản hồi hữu ích nêu hành vi quan sát, tác động và bước cải thiện có thể thực hiện.",
+            "Cộng tác làm rõ lợi ích của các bên để tìm giải pháp phù hợp khi có điều kiện.",
+            "Thỏa hiệp tìm điểm chấp nhận được bằng việc mỗi bên nhường một phần.",
+            "Adjourning là giai đoạn kết thúc, bàn giao và giải tán hoặc chuyển đổi nhóm."
+          ],
+          "answer": "D",
+          "explain": "Adjourning là giai đoạn kết thúc, bàn giao và giải tán hoặc chuyển đổi nhóm.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-k11",
+          "question": "Nhận định nào giải thích đúng về Phản hồi cụ thể?",
+          "options": [
+            "Phản hồi hữu ích nêu hành vi quan sát, tác động và bước cải thiện có thể thực hiện.",
+            "Cộng tác làm rõ lợi ích của các bên để tìm giải pháp phù hợp khi có điều kiện.",
+            "Thỏa hiệp tìm điểm chấp nhận được bằng việc mỗi bên nhường một phần.",
+            "Ảnh hưởng từ chuyên môn dựa trên kiến thức, kỹ năng và sự tin cậy trong lĩnh vực liên quan."
+          ],
+          "answer": "A",
+          "explain": "Phản hồi hữu ích nêu hành vi quan sát, tác động và bước cải thiện có thể thực hiện.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-k12",
+          "question": "Nhận định nào giải thích đúng về Cộng tác xử lý xung đột?",
+          "options": [
+            "Thỏa hiệp tìm điểm chấp nhận được bằng việc mỗi bên nhường một phần.",
+            "Cộng tác làm rõ lợi ích của các bên để tìm giải pháp phù hợp khi có điều kiện.",
+            "Ảnh hưởng từ chuyên môn dựa trên kiến thức, kỹ năng và sự tin cậy trong lĩnh vực liên quan.",
+            "Kế hoạch nhân lực xác định vai trò, kỹ năng, trách nhiệm và thời điểm cần người."
+          ],
+          "answer": "B",
+          "explain": "Cộng tác làm rõ lợi ích của các bên để tìm giải pháp phù hợp khi có điều kiện.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-k13",
+          "question": "Nhận định nào giải thích đúng về Thỏa hiệp?",
+          "options": [
+            "Ảnh hưởng từ chuyên môn dựa trên kiến thức, kỹ năng và sự tin cậy trong lĩnh vực liên quan.",
+            "Kế hoạch nhân lực xác định vai trò, kỹ năng, trách nhiệm và thời điểm cần người.",
+            "Thỏa hiệp tìm điểm chấp nhận được bằng việc mỗi bên nhường một phần.",
+            "R là người thực hiện công việc hoặc tạo kết quả theo phân công."
+          ],
+          "answer": "C",
+          "explain": "Thỏa hiệp tìm điểm chấp nhận được bằng việc mỗi bên nhường một phần.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-k14",
+          "question": "Nhận định nào giải thích đúng về Quyền chuyên gia?",
+          "options": [
+            "Kế hoạch nhân lực xác định vai trò, kỹ năng, trách nhiệm và thời điểm cần người.",
+            "R là người thực hiện công việc hoặc tạo kết quả theo phân công.",
+            "A là người chịu trách nhiệm cuối cùng về kết quả hoặc quyết định của đầu việc.",
+            "Ảnh hưởng từ chuyên môn dựa trên kiến thức, kỹ năng và sự tin cậy trong lĩnh vực liên quan."
+          ],
+          "answer": "D",
+          "explain": "Ảnh hưởng từ chuyên môn dựa trên kiến thức, kỹ năng và sự tin cậy trong lĩnh vực liên quan.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
         }
       ],
       "downloads": [
@@ -1218,6 +2440,136 @@ window.COURSE = {
           "answer": "B",
           "explain": "Quyết định có thể truy vết khi nơi lưu và trách nhiệm được định trước.",
           "hint": "Tách dữ kiện khỏi kết luận. Đối chiếu với quy tắc hoặc công thức vừa học."
+        },
+        {
+          "id": "7-k1",
+          "question": "Nhận định nào giải thích đúng về Kế hoạch truyền thông?",
+          "options": [
+            "Trao đổi tương tác cho phép phản hồi trực tiếp khi làm rõ vấn đề giữa các bên.",
+            "Push gửi thông tin đến người nhận được xác định, ví dụ email thông báo.",
+            "Pull đặt tài liệu tại nơi người cần có thể tự tìm và truy cập.",
+            "Kế hoạch truyền thông xác định ai cần thông tin gì, khi nào, qua kênh nào và ai chịu trách nhiệm."
+          ],
+          "answer": "D",
+          "explain": "Kế hoạch truyền thông xác định ai cần thông tin gì, khi nào, qua kênh nào và ai chịu trách nhiệm.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "7-k2",
+          "question": "Nhận định nào giải thích đúng về Truyền thông tương tác?",
+          "options": [
+            "Trao đổi tương tác cho phép phản hồi trực tiếp khi làm rõ vấn đề giữa các bên.",
+            "Push gửi thông tin đến người nhận được xác định, ví dụ email thông báo.",
+            "Pull đặt tài liệu tại nơi người cần có thể tự tìm và truy cập.",
+            "Với n người, số cặp giao tiếp tiềm năng là n nhân n trừ một rồi chia hai."
+          ],
+          "answer": "A",
+          "explain": "Trao đổi tương tác cho phép phản hồi trực tiếp khi làm rõ vấn đề giữa các bên.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "7-k3",
+          "question": "Nhận định nào giải thích đúng về Truyền thông push?",
+          "options": [
+            "Pull đặt tài liệu tại nơi người cần có thể tự tìm và truy cập.",
+            "Push gửi thông tin đến người nhận được xác định, ví dụ email thông báo.",
+            "Với n người, số cặp giao tiếp tiềm năng là n nhân n trừ một rồi chia hai.",
+            "Biên bản ghi quyết định, người phụ trách và hạn giúp các bên có nguồn tham chiếu chung."
+          ],
+          "answer": "B",
+          "explain": "Push gửi thông tin đến người nhận được xác định, ví dụ email thông báo.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "7-k4",
+          "question": "Nhận định nào giải thích đúng về Truyền thông pull?",
+          "options": [
+            "Với n người, số cặp giao tiếp tiềm năng là n nhân n trừ một rồi chia hai.",
+            "Biên bản ghi quyết định, người phụ trách và hạn giúp các bên có nguồn tham chiếu chung.",
+            "Pull đặt tài liệu tại nơi người cần có thể tự tìm và truy cập.",
+            "Báo cáo trạng thái cần thể hiện tiến độ, sai lệch, rủi ro và quyết định cần xử lý."
+          ],
+          "answer": "C",
+          "explain": "Pull đặt tài liệu tại nơi người cần có thể tự tìm và truy cập.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "7-k5",
+          "question": "Nhận định nào giải thích đúng về Kênh giao tiếp?",
+          "options": [
+            "Biên bản ghi quyết định, người phụ trách và hạn giúp các bên có nguồn tham chiếu chung.",
+            "Báo cáo trạng thái cần thể hiện tiến độ, sai lệch, rủi ro và quyết định cần xử lý.",
+            "Xác nhận người nhận hiểu đúng giúp đánh giá hiệu quả truyền thông sau khi gửi.",
+            "Với n người, số cặp giao tiếp tiềm năng là n nhân n trừ một rồi chia hai."
+          ],
+          "answer": "D",
+          "explain": "Với n người, số cặp giao tiếp tiềm năng là n nhân n trừ một rồi chia hai.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "7-k6",
+          "question": "Nhận định nào giải thích đúng về Biên bản quyết định?",
+          "options": [
+            "Biên bản ghi quyết định, người phụ trách và hạn giúp các bên có nguồn tham chiếu chung.",
+            "Báo cáo trạng thái cần thể hiện tiến độ, sai lệch, rủi ro và quyết định cần xử lý.",
+            "Xác nhận người nhận hiểu đúng giúp đánh giá hiệu quả truyền thông sau khi gửi.",
+            "Ngôn ngữ cơ thể cần được đọc cùng bối cảnh, không đủ để kết luận chắc chắn ý định."
+          ],
+          "answer": "A",
+          "explain": "Biên bản ghi quyết định, người phụ trách và hạn giúp các bên có nguồn tham chiếu chung.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "7-k7",
+          "question": "Nhận định nào giải thích đúng về Báo cáo trạng thái?",
+          "options": [
+            "Xác nhận người nhận hiểu đúng giúp đánh giá hiệu quả truyền thông sau khi gửi.",
+            "Báo cáo trạng thái cần thể hiện tiến độ, sai lệch, rủi ro và quyết định cần xử lý.",
+            "Ngôn ngữ cơ thể cần được đọc cùng bối cảnh, không đủ để kết luận chắc chắn ý định.",
+            "Hồ sơ cuối dự án có thể gồm nghiệm thu, hướng dẫn vận hành và bài học kinh nghiệm."
+          ],
+          "answer": "B",
+          "explain": "Báo cáo trạng thái cần thể hiện tiến độ, sai lệch, rủi ro và quyết định cần xử lý.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "7-k8",
+          "question": "Nhận định nào giải thích đúng về Xác nhận tiếp nhận?",
+          "options": [
+            "Ngôn ngữ cơ thể cần được đọc cùng bối cảnh, không đủ để kết luận chắc chắn ý định.",
+            "Hồ sơ cuối dự án có thể gồm nghiệm thu, hướng dẫn vận hành và bài học kinh nghiệm.",
+            "Xác nhận người nhận hiểu đúng giúp đánh giá hiệu quả truyền thông sau khi gửi.",
+            "Kế hoạch truyền thông xác định ai cần thông tin gì, khi nào, qua kênh nào và ai chịu trách nhiệm."
+          ],
+          "answer": "C",
+          "explain": "Xác nhận người nhận hiểu đúng giúp đánh giá hiệu quả truyền thông sau khi gửi.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "7-k9",
+          "question": "Nhận định nào giải thích đúng về Ngôn ngữ cơ thể?",
+          "options": [
+            "Hồ sơ cuối dự án có thể gồm nghiệm thu, hướng dẫn vận hành và bài học kinh nghiệm.",
+            "Kế hoạch truyền thông xác định ai cần thông tin gì, khi nào, qua kênh nào và ai chịu trách nhiệm.",
+            "Trao đổi tương tác cho phép phản hồi trực tiếp khi làm rõ vấn đề giữa các bên.",
+            "Ngôn ngữ cơ thể cần được đọc cùng bối cảnh, không đủ để kết luận chắc chắn ý định."
+          ],
+          "answer": "D",
+          "explain": "Ngôn ngữ cơ thể cần được đọc cùng bối cảnh, không đủ để kết luận chắc chắn ý định.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "7-k10",
+          "question": "Nhận định nào giải thích đúng về Lưu hồ sơ?",
+          "options": [
+            "Hồ sơ cuối dự án có thể gồm nghiệm thu, hướng dẫn vận hành và bài học kinh nghiệm.",
+            "Kế hoạch truyền thông xác định ai cần thông tin gì, khi nào, qua kênh nào và ai chịu trách nhiệm.",
+            "Trao đổi tương tác cho phép phản hồi trực tiếp khi làm rõ vấn đề giữa các bên.",
+            "Push gửi thông tin đến người nhận được xác định, ví dụ email thông báo."
+          ],
+          "answer": "A",
+          "explain": "Hồ sơ cuối dự án có thể gồm nghiệm thu, hướng dẫn vận hành và bài học kinh nghiệm.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
         }
       ],
       "downloads": [
@@ -1371,6 +2723,162 @@ window.COURSE = {
           "answer": "C",
           "explain": "Chênh lệch có ý nghĩa khi người đọc biết nguyên nhân và quyết định liên quan.",
           "hint": "Tách dữ kiện khỏi kết luận. Đối chiếu với quy tắc hoặc công thức vừa học."
+        },
+        {
+          "id": "8-k1",
+          "question": "Nhận định nào giải thích đúng về ProjectLibre?",
+          "options": [
+            "ProjectLibre hỗ trợ lập lịch, quan sát Gantt và quản lý thông tin dự án.",
+            "Summary task gom các công việc con thành một nhóm trong cấu trúc công việc.",
+            "Predecessor là hoạt động có quan hệ logic đi trước một hoạt động khác.",
+            "Gantt thể hiện các hoạt động và thời gian của chúng trên trục lịch."
+          ],
+          "answer": "A",
+          "explain": "ProjectLibre hỗ trợ lập lịch, quan sát Gantt và quản lý thông tin dự án.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "8-k2",
+          "question": "Nhận định nào giải thích đúng về Summary task?",
+          "options": [
+            "Predecessor là hoạt động có quan hệ logic đi trước một hoạt động khác.",
+            "Summary task gom các công việc con thành một nhóm trong cấu trúc công việc.",
+            "Gantt thể hiện các hoạt động và thời gian của chúng trên trục lịch.",
+            "Calendar xác định các khoảng thời gian làm việc và nghỉ dùng trong lập lịch."
+          ],
+          "answer": "B",
+          "explain": "Summary task gom các công việc con thành một nhóm trong cấu trúc công việc.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "8-k3",
+          "question": "Nhận định nào giải thích đúng về Predecessor?",
+          "options": [
+            "Gantt thể hiện các hoạt động và thời gian của chúng trên trục lịch.",
+            "Calendar xác định các khoảng thời gian làm việc và nghỉ dùng trong lập lịch.",
+            "Predecessor là hoạt động có quan hệ logic đi trước một hoạt động khác.",
+            "Gán nguồn lực liên kết người hoặc nguồn lực với hoạt động cần thực hiện."
+          ],
+          "answer": "C",
+          "explain": "Predecessor là hoạt động có quan hệ logic đi trước một hoạt động khác.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "8-k4",
+          "question": "Nhận định nào giải thích đúng về Gantt chart?",
+          "options": [
+            "Calendar xác định các khoảng thời gian làm việc và nghỉ dùng trong lập lịch.",
+            "Gán nguồn lực liên kết người hoặc nguồn lực với hoạt động cần thực hiện.",
+            "Overallocation xảy ra khi mức phân công vượt khả năng khả dụng trong cùng khoảng thời gian.",
+            "Gantt thể hiện các hoạt động và thời gian của chúng trên trục lịch."
+          ],
+          "answer": "D",
+          "explain": "Gantt thể hiện các hoạt động và thời gian của chúng trên trục lịch.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "8-k5",
+          "question": "Nhận định nào giải thích đúng về Calendar dự án?",
+          "options": [
+            "Calendar xác định các khoảng thời gian làm việc và nghỉ dùng trong lập lịch.",
+            "Gán nguồn lực liên kết người hoặc nguồn lực với hoạt động cần thực hiện.",
+            "Overallocation xảy ra khi mức phân công vượt khả năng khả dụng trong cùng khoảng thời gian.",
+            "Lưu baseline giữ ảnh chụp kế hoạch được duyệt để so sánh với thực tế."
+          ],
+          "answer": "A",
+          "explain": "Calendar xác định các khoảng thời gian làm việc và nghỉ dùng trong lập lịch.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "8-k6",
+          "question": "Nhận định nào giải thích đúng về Resource assignment?",
+          "options": [
+            "Overallocation xảy ra khi mức phân công vượt khả năng khả dụng trong cùng khoảng thời gian.",
+            "Gán nguồn lực liên kết người hoặc nguồn lực với hoạt động cần thực hiện.",
+            "Lưu baseline giữ ảnh chụp kế hoạch được duyệt để so sánh với thực tế.",
+            "Cập nhật tiến độ ghi nhận thông tin thực tế theo dữ liệu và thời điểm báo cáo."
+          ],
+          "answer": "B",
+          "explain": "Gán nguồn lực liên kết người hoặc nguồn lực với hoạt động cần thực hiện.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "8-k7",
+          "question": "Nhận định nào giải thích đúng về Resource overallocation?",
+          "options": [
+            "Lưu baseline giữ ảnh chụp kế hoạch được duyệt để so sánh với thực tế.",
+            "Cập nhật tiến độ ghi nhận thông tin thực tế theo dữ liệu và thời điểm báo cáo.",
+            "Overallocation xảy ra khi mức phân công vượt khả năng khả dụng trong cùng khoảng thời gian.",
+            "Filter thay đổi tập công việc được hiển thị mà không tự xóa công việc khỏi kế hoạch."
+          ],
+          "answer": "C",
+          "explain": "Overallocation xảy ra khi mức phân công vượt khả năng khả dụng trong cùng khoảng thời gian.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "8-k8",
+          "question": "Nhận định nào giải thích đúng về Lưu baseline?",
+          "options": [
+            "Cập nhật tiến độ ghi nhận thông tin thực tế theo dữ liệu và thời điểm báo cáo.",
+            "Filter thay đổi tập công việc được hiển thị mà không tự xóa công việc khỏi kế hoạch.",
+            "Milestone thường được đặt thời lượng bằng không để đánh dấu một mốc.",
+            "Lưu baseline giữ ảnh chụp kế hoạch được duyệt để so sánh với thực tế."
+          ],
+          "answer": "D",
+          "explain": "Lưu baseline giữ ảnh chụp kế hoạch được duyệt để so sánh với thực tế.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "8-k9",
+          "question": "Nhận định nào giải thích đúng về Cập nhật tiến độ?",
+          "options": [
+            "Cập nhật tiến độ ghi nhận thông tin thực tế theo dữ liệu và thời điểm báo cáo.",
+            "Filter thay đổi tập công việc được hiển thị mà không tự xóa công việc khỏi kế hoạch.",
+            "Milestone thường được đặt thời lượng bằng không để đánh dấu một mốc.",
+            "Các hoạt động trên đường găng cần được theo dõi vì chậm trễ có thể ảnh hưởng ngày kết thúc."
+          ],
+          "answer": "A",
+          "explain": "Cập nhật tiến độ ghi nhận thông tin thực tế theo dữ liệu và thời điểm báo cáo.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "8-k10",
+          "question": "Nhận định nào giải thích đúng về Filter?",
+          "options": [
+            "Milestone thường được đặt thời lượng bằng không để đánh dấu một mốc.",
+            "Filter thay đổi tập công việc được hiển thị mà không tự xóa công việc khỏi kế hoạch.",
+            "Các hoạt động trên đường găng cần được theo dõi vì chậm trễ có thể ảnh hưởng ngày kết thúc.",
+            "ProjectLibre hỗ trợ lập lịch, quan sát Gantt và quản lý thông tin dự án."
+          ],
+          "answer": "B",
+          "explain": "Filter thay đổi tập công việc được hiển thị mà không tự xóa công việc khỏi kế hoạch.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "8-k11",
+          "question": "Nhận định nào giải thích đúng về Milestone trong phần mềm?",
+          "options": [
+            "Các hoạt động trên đường găng cần được theo dõi vì chậm trễ có thể ảnh hưởng ngày kết thúc.",
+            "ProjectLibre hỗ trợ lập lịch, quan sát Gantt và quản lý thông tin dự án.",
+            "Milestone thường được đặt thời lượng bằng không để đánh dấu một mốc.",
+            "Summary task gom các công việc con thành một nhóm trong cấu trúc công việc."
+          ],
+          "answer": "C",
+          "explain": "Milestone thường được đặt thời lượng bằng không để đánh dấu một mốc.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "8-k12",
+          "question": "Nhận định nào giải thích đúng về Critical path trong phần mềm?",
+          "options": [
+            "ProjectLibre hỗ trợ lập lịch, quan sát Gantt và quản lý thông tin dự án.",
+            "Summary task gom các công việc con thành một nhóm trong cấu trúc công việc.",
+            "Predecessor là hoạt động có quan hệ logic đi trước một hoạt động khác.",
+            "Các hoạt động trên đường găng cần được theo dõi vì chậm trễ có thể ảnh hưởng ngày kết thúc."
+          ],
+          "answer": "D",
+          "explain": "Các hoạt động trên đường găng cần được theo dõi vì chậm trễ có thể ảnh hưởng ngày kết thúc.",
+          "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
         }
       ],
       "downloads": [
