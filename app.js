@@ -1,0 +1,90 @@
+const course=window.COURSE;
+const app=document.querySelector('#app');
+document.querySelector('#subject').textContent=course.title;
+document.title=course.title;
+let progress={};
+const storageKey='qt-study:'+location.pathname+':'+course.title;
+try{progress=JSON.parse(localStorage.getItem(storageKey)||'{}')||{}}catch{}
+let timer;
+const questions=course.chapters.flatMap(c=>c.questions||[]);
+function el(tag,text,cls){const item=document.createElement(tag);if(text)item.textContent=text;if(cls)item.className=cls;return item}
+function button(label,action,cls='btn'){const b=el('button',label,cls);b.onclick=action;return b}
+function page(title){clearInterval(timer);app.replaceChildren(el('h1',title,'page-title'));window.scrollTo(0,0)}
+function shuffled(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+function home(){
+ page(course.title);
+ const intro=el('section',null,'hero');
+ intro.append(el('h2',course.chapters.length?'Chọn chương để bắt đầu':'Thư mục đã sẵn sàng'),el('p',course.chapters.length?'Đọc bài giảng, xem sơ đồ và luyện câu hỏi ngay trong từng chương.':'Đặt tài liệu môn học vào thư mục tai-lieu và gửi yêu cầu biên soạn trong Codex.'));
+ if(course.exam.practiceOnly)intro.append(el('p','Thi thử 40 câu / 45 phút là cấu hình luyện tập. Tài liệu nguồn chưa nêu thể thức đề.'));
+ app.append(intro);
+ const cards=el('div',null,'grid');
+ for(const chapter of course.chapters){
+  const card=button(chapter.title,()=>openChapter(chapter),'card chapter');
+  card.append(el('p',(chapter.questions?.length||0)+' câu luyện tập'));cards.append(card)
+ }
+ app.append(cards);
+}
+function openChapter(chapter){
+ page(chapter.title);
+ const content=el('article',null,'card lecture');
+ if(chapter.objectives?.length){content.append(el('h2','Mục tiêu'));const list=el('ul');for(const x of chapter.objectives)list.append(el('li',x));content.append(list)}
+ const toc=el('nav',null,'lecture-toc');toc.setAttribute('aria-label','Mục lục chương');content.append(toc);
+ for(const [i,unit] of (chapter.units||[]).entries()){
+  const group=el('section',null,'lecture-unit');group.id='muc-'+(i+1);group.append(el('h3',unit.title));const jump=el('a',unit.title,'soft');jump.href='#'+group.id;toc.append(jump);
+  for(const part of unit.sections||[]){const section=el('section',null,'lecture-part');section.append(el('h4',part.heading),el('p',part.text));group.append(section)}
+  content.append(group);
+ }
+ for(const map of chapter.maps||[]){const group=el('section',null,'lecture-unit');const image=el('img',null,'visual-picture');image.src=map.src;image.alt=map.alt||map.title;group.append(el('h3',map.title),image,el('p',map.example));content.append(group)}
+ for(const file of chapter.downloads||[]){const link=el('a',file.label,'btn outline');link.href=file.href;link.download='';content.append(link)}
+ if(location.protocol==="file:" && chapter.source){const original=el('a','Mở PDF bài giảng gốc','btn outline');original.href='../tai-lieu/'+encodeURIComponent(chapter.source);original.target='_blank';original.rel='noopener';content.append(original)}
+ const pool=chapter.questions||[];if(pool.length)content.append(button('Luyện theo chương',()=>quiz(pool)));
+ app.append(content);
+}
+function quiz(pool,minutes=0){
+ if(!pool.length){page('Chưa có câu hỏi');app.append(button('Về trang chủ',home));return}
+ page('Luyện tập');
+ let index=0, correct=0, finished=false;
+ const missed=[], deadline=Date.now()+minutes*60000;
+ const card=el('section',null,'card quiz-card content');app.append(card);
+ const clock=el('div');
+ function finish(expired=false){
+  if(finished)return;finished=true;
+  if(expired)for(const q of pool.slice(index+(answered?1:0)))missed.push(q);
+  page('Kết quả luyện tập');const result=el('section',null,'card content');
+  result.append(el('p',correct+' / '+pool.length+' câu đúng. '+missed.length+' câu cần ôn.'));
+  if(missed.length)result.append(button('Làm lại câu cần ôn',()=>quiz(missed)));
+  result.append(button('Về trang chủ',home,'btn outline'));app.append(result);
+ }
+ let answered=false;
+ function draw(){
+  answered=false;
+  const q=pool[index];
+  const progressBar=el('div',null,'bar');const fill=el('span');fill.style.width=(100*(index+1)/pool.length)+'%';progressBar.append(fill);
+  card.replaceChildren(el('div','Câu '+(index+1)+' / '+pool.length,'quiz-top'),clock,progressBar,el('h2',q.question,'question'));
+  if(q.hint){const hint=el('details');hint.append(el('summary','Xem gợi ý'),el('p',q.hint));card.append(hint)}
+  const options=q.options.map((value,i)=>button('ABCD'[i]+'. '+value,()=>{
+   if(answered||finished)return;answered=true;
+   const right='ABCD'[i]===q.answer;
+   if(right)correct++;else missed.push(q);
+   progress[q.id]=right?'correct':'wrong';
+   try{localStorage.setItem(storageKey,JSON.stringify(progress))}catch{}
+   options.forEach((b,j)=>{b.disabled=true;if('ABCD'[j]===q.answer)b.classList.add('correct')});
+   if(!right)options[i].classList.add('wrong');
+   const feedback=el('div',(right?'Chính xác. ':'Đáp án '+q.answer+'. ')+q.explain,'feedback');feedback.setAttribute('role','status');
+   const next=button(index+1===pool.length?'Xem kết quả':'Câu tiếp theo',()=>{index++;if(index===pool.length)finish();else draw()});
+   card.append(feedback,next);next.focus();
+  },'option'));card.append(...options);
+ }
+ draw();
+ if(minutes){
+  const tick=()=>{const left=Math.max(0,Math.ceil((deadline-Date.now())/1000));clock.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');if(!left)finish(true)};
+  timer=setInterval(tick,250);tick();
+ }
+}
+const nav=document.querySelector('#nav');
+nav.append(button('Tổng quan',home,'active'));
+nav.append(button('Ôn câu sai',()=>quiz(questions.filter(q=>progress[q.id]==='wrong')),''));
+const exam=button('Thi thử',()=>quiz(shuffled(questions).slice(0,course.exam.count),course.exam.minutes),'');
+exam.disabled=questions.length<course.exam.count;nav.append(exam);
+for(const chapter of course.chapters)nav.append(button(chapter.title,()=>openChapter(chapter),''));
+home();
