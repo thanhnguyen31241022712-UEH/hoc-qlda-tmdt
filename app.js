@@ -6,6 +6,8 @@ let progress={};
 const storageKey='qt-study:'+location.pathname+':'+course.title;
 try{progress=JSON.parse(localStorage.getItem(storageKey)||'{}')||{}}catch{}
 let timer;
+const bookmarkKey=storageKey+':bookmarks';
+let bookmarks=[];try{bookmarks=JSON.parse(localStorage.getItem(bookmarkKey)||'[]')}catch{}
 const questions=course.chapters.flatMap(c=>c.questions||[]);
 function el(tag,text,cls){const item=document.createElement(tag);if(text)item.textContent=text;if(cls)item.className=cls;return item}
 function button(label,action,cls='btn'){const b=el('button',label,cls);b.onclick=action;return b}
@@ -25,6 +27,8 @@ function home(){
  actions.append(button('Ôn các câu từng làm sai',()=>quiz(questions.filter(q=>progress[q.id]==='wrong')),'btn outline'));
  actions.append(button('Sao lưu tiến độ',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(progress)],{type:'application/json'}));a.download='tien-do-qlda.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)},'btn outline'));
  actions.append(button('Khôi phục tiến độ',()=>{const input=document.createElement('input');input.type='file';input.accept='.json,application/json';input.onchange=async()=>{try{const data=JSON.parse(await input.files[0].text());if(!data||Array.isArray(data)||typeof data!=='object'||Object.values(data).some(x=>!['wrong','correct'].includes(x)))throw Error();progress=data;localStorage.setItem(storageKey,JSON.stringify(progress));home()}catch{alert('Tệp tiến độ không hợp lệ.')}};input.click()},'btn outline'));
+ actions.append(button('Câu đã đánh dấu',()=>quiz(questions.filter(q=>bookmarks.includes(q.id))),'btn outline'));
+ actions.append(button('Tra cứu kiến thức',searchCourse,'btn outline'));
  app.append(actions);
  const section=el('div',null,'section-head');section.id='chapters';const heading=el('div');heading.append(el('h2','Bắt đầu từ một chương'),el('p','Đọc theo chủ đề, sau đó luyện tập ngay.'));section.append(heading);app.append(section);
  const cards=el('div',null,'grid');
@@ -34,7 +38,26 @@ function home(){
   const bottom=el('div',null,'card-bottom');bottom.append(el('span',(chapter.units?.length||0)+' mục · '+(chapter.questions?.length||0)+' câu'),el('b','Vào học'));card.append(bottom);cards.append(card);
  });
  app.append(cards);
-}function openChapter(chapter){
+}function searchCourse(){
+ page('Tra cứu kiến thức');
+ const input=el('input',null,'search');input.placeholder='Tìm từ khóa, ví dụ: PERT, Scrum, RACI…';input.setAttribute('aria-label','Tìm nội dung');
+ const results=el('div');app.append(input,results);
+ function update(){
+  results.replaceChildren();const term=input.value.trim().toLocaleLowerCase('vi');if(!term){results.append(el('p','Nhập từ khóa để tìm trong bài học và câu hỏi.','muted'));return}
+  for(const c of course.chapters){
+   const hits=c.units.flatMap(u=>u.sections.map(x=>({...x,unit:u.title}))).filter(x=>(x.heading+' '+x.text).toLocaleLowerCase('vi').includes(term));
+   const qs=c.questions.filter(q=>(q.question+' '+q.explain).toLocaleLowerCase('vi').includes(term));
+   if(!hits.length&&!qs.length)continue;
+   const card=el('section',null,'card');card.append(el('h3',c.title));
+   hits.forEach(x=>{const d=el('div',null,'search-hit');d.append(el('strong',x.unit+' · '+x.heading),el('p',x.text));card.append(d)});
+   if(qs.length)card.append(button('Luyện '+qs.length+' câu phù hợp',()=>quiz(qs),'btn outline'));
+   card.append(button('Mở chương',()=>openChapter(c),'text-btn'));results.append(card);
+  }
+  if(!results.children.length)results.append(el('p','Không tìm thấy nội dung phù hợp.','muted'));
+ }
+ input.oninput=update;update();input.focus();
+}
+function openChapter(chapter){
  page(chapter.title);
  app.append(button('‹ Tất cả chương',home,'back'));
  const content=el('article',null,'card lecture');
@@ -72,6 +95,7 @@ function quiz(pool,minutes=0){
   const q=pool[index];
   const progressBar=el('div',null,'bar');const fill=el('span');fill.style.width=(100*(index+1)/pool.length)+'%';progressBar.append(fill);
   card.replaceChildren(el('div','Câu '+(index+1)+' / '+pool.length,'quiz-top'),clock,progressBar,el('h2',q.question,'question'));
+  const mark=button(bookmarks.includes(q.id)?'★ Đã đánh dấu':'☆ Đánh dấu câu này',()=>{if(bookmarks.includes(q.id))bookmarks=bookmarks.filter(x=>x!==q.id);else bookmarks.push(q.id);try{localStorage.setItem(bookmarkKey,JSON.stringify(bookmarks))}catch{}mark.textContent=bookmarks.includes(q.id)?'★ Đã đánh dấu':'☆ Đánh dấu câu này'},'text-btn');card.append(mark);
   if(q.hint){const hint=el('details');hint.append(el('summary','Xem gợi ý'),el('p',q.hint));card.append(hint)}
   const options=q.options.map((value,i)=>button('ABCD'[i]+'. '+value,()=>{
    if(answered||finished)return;answered=true;
@@ -95,6 +119,7 @@ function quiz(pool,minutes=0){
 const nav=document.querySelector('#nav');
 nav.append(button('Tổng quan',home,'active'));
 nav.append(button('Học theo chương',()=>{home();document.querySelector('#chapters').scrollIntoView()},''));
+nav.append(button('Tra cứu',searchCourse,''));
 nav.append(button('Ôn câu sai',()=>quiz(questions.filter(q=>progress[q.id]==='wrong')),''));
 const exam=button('Thi thử',()=>quiz(shuffled(questions).slice(0,course.exam.count),course.exam.minutes),'');
 exam.disabled=questions.length<course.exam.count;nav.append(exam);
