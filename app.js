@@ -14,9 +14,9 @@ function button(label,action,cls='btn'){const b=el('button',label,cls);b.onclick
 function page(title){clearInterval(timer);app.replaceChildren(el('h1',title,'page-title'));window.scrollTo(0,0)}
 function shuffled(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
 function home(){
- page('Không gian ôn tập');
+ page('Tổng quan');
  const intro=el('section',null,'hero');
- intro.append(el('div','HỌC CÓ LỘ TRÌNH · ÔN CÓ TRỌNG TÂM','eyebrow'),el('h1','Mỗi ngày một chút, tự tin hơn khi đi thi.'),el('p','Học kiến thức nền, làm bài theo chương và luyện lại những câu bạn chưa vững.'),button('Khám phá các chương',()=>document.querySelector('#chapters').scrollIntoView({behavior:'smooth'})));
+ intro.append(el('div','HỌC CÓ LỘ TRÌNH · ÔN CÓ TRỌNG TÂM','eyebrow'),el('h1','Học theo từng bước, nắm chắc từng chương.'),el('p','Học kiến thức nền, làm bài theo chương và luyện lại những câu bạn chưa vững.'),button('Khám phá các chương',()=>document.querySelector('#chapters').scrollIntoView({behavior:'smooth'})));
  app.append(intro);
  const stats=el('div',null,'stats');
  for(const [n,label] of [[course.chapters.length,'chương và chủ đề'],[questions.length,'câu luyện tập'],[Object.keys(progress).length,'câu đã trả lời'],[Object.values(progress).filter(x=>x==='wrong').length,'câu cần ôn lại']]){
@@ -123,5 +123,5 @@ nav.append(button('Tra cứu',searchCourse,''));
 nav.append(button('Ôn câu sai',()=>quiz(questions.filter(q=>progress[q.id]==='wrong')),''));
 const exam=button('Thi thử',()=>quiz(shuffled(questions).slice(0,course.exam.count),course.exam.minutes),'');
 exam.disabled=questions.length<course.exam.count;nav.append(exam);
-for(const chapter of course.chapters)nav.append(button(chapter.title,()=>openChapter(chapter),''));
+
 home();
