@@ -117,11 +117,11 @@ function quiz(pool,minutes=0){
  }
 }
 const nav=document.querySelector('#nav');
-nav.append(button('Tổng quan',home,'active'));
-nav.append(button('Học theo chương',()=>{home();document.querySelector('#chapters').scrollIntoView()},''));
-nav.append(button('Tra cứu',searchCourse,''));
-nav.append(button('Ôn câu sai',()=>quiz(questions.filter(q=>progress[q.id]==='wrong')),''));
-const exam=button('Thi thử',()=>quiz(shuffled(questions).slice(0,course.exam.count),course.exam.minutes),'');
+nav.append(button('⌂   Tổng quan',home,'active'));
+nav.append(button('▤   Học theo chương',()=>{home();document.querySelector('#chapters').scrollIntoView()},''));
+nav.append(button('⌕   Tra cứu',searchCourse,''));
+nav.append(button('◉   Ôn câu sai',()=>quiz(questions.filter(q=>progress[q.id]==='wrong')),''));
+const exam=button('◷   Thi thử',()=>quiz(shuffled(questions).slice(0,course.exam.count),course.exam.minutes),'');
 exam.disabled=questions.length<course.exam.count;nav.append(exam);
 
 home();

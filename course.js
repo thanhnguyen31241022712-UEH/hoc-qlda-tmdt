@@ -346,6 +346,45 @@ window.COURSE = {
           "answer": "C",
           "explain": "Deliverable là kết quả có thể xác định và kiểm tra, ví dụ chức năng checkout được nghiệm thu.",
           "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "1-v22",
+          "question": "Một nhóm triển khai website trong 3 tháng, sau đó vận hành mỗi ngày. Điều gì là dự án?",
+          "options": [
+            "Xử lý đơn lặp lại",
+            "Trực hỗ trợ thường xuyên",
+            "Triển khai website trong 3 tháng",
+            "Cập nhật tồn kho hằng ngày"
+          ],
+          "answer": "C",
+          "explain": "Việc triển khai có kết quả và thời điểm kết thúc, còn vận hành là hoạt động liên tục.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "1-v23",
+          "question": "Chức năng được giao đủ, đúng hạn nhưng khách hàng không thể hoàn tất thanh toán. Đánh giá nào hợp lý?",
+          "options": [
+            "Chắc chắn thành công toàn diện",
+            "Chỉ cần kiểm tra logo",
+            "Mặc nhiên đạt lợi ích kinh doanh",
+            "Cần kiểm tra tiêu chí chất lượng và nghiệm thu"
+          ],
+          "answer": "D",
+          "explain": "Ngày giao và phạm vi không thay thế tiêu chí hoạt động của kết quả.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "1-v24",
+          "question": "Sponsor muốn giảm ngân sách, PM nên làm gì trước khi cam kết?",
+          "options": [
+            "Đánh giá ảnh hưởng phạm vi, chất lượng, lịch và rủi ro",
+            "Xóa kiểm thử ngay",
+            "Bỏ qua yêu cầu gốc",
+            "Tự thay ngày phát hành không báo ai"
+          ],
+          "answer": "A",
+          "explain": "Phân tích phương án giúp người có thẩm quyền chọn đánh đổi có thông tin.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
         }
       ],
       "downloads": [
@@ -700,6 +739,45 @@ window.COURSE = {
           "answer": "D",
           "explain": "Có thể giữ mốc kinh doanh cố định đồng thời phát triển một phần giao diện qua các vòng lặp.",
           "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "2-v22",
+          "question": "Nhóm xác định mục tiêu và sponsor trước khi lập lịch chi tiết. Đây là nhóm việc nào?",
+          "options": [
+            "Kết thúc",
+            "Chỉ kiểm soát chất lượng",
+            "Đóng hợp đồng",
+            "Khởi động"
+          ],
+          "answer": "D",
+          "explain": "Khởi động cho phép dự án hình thành trước khi lập kế hoạch chi tiết.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "2-v23",
+          "question": "Khi dự án đang thực hiện, chi phí vượt kế hoạch. Việc đo và đề xuất điều chỉnh thuộc nhóm nào?",
+          "options": [
+            "Giám sát và kiểm soát",
+            "Chỉ khởi động",
+            "Chỉ kết thúc",
+            "Tự động là nghiệm thu"
+          ],
+          "answer": "A",
+          "explain": "Kiểm soát có thể diễn ra đồng thời với thực hiện.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "2-v24",
+          "question": "Yêu cầu giao diện liên tục được phản hồi nhưng quy định pháp lý cố định. Phương án phù hợp?",
+          "options": [
+            "Không kiểm tra pháp lý",
+            "Kết hợp mốc tuân thủ với vòng lặp giao diện",
+            "Không nhận phản hồi",
+            "Chỉ nghiệm thu một lần sau chiến dịch"
+          ],
+          "answer": "B",
+          "explain": "Có thể kết hợp ràng buộc cố định và triển khai lặp ở phần chưa rõ.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
         }
       ],
       "downloads": [
@@ -1171,6 +1249,84 @@ window.COURSE = {
           "answer": "D",
           "explain": "Nhật ký rủi ro ghi sự kiện, khả năng, tác động, chủ sở hữu và phản ứng theo dõi.",
           "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "3-v31",
+          "question": "Một công việc có O=3, M=6, P=15. Ước lượng PERT là bao nhiêu?",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": "B",
+          "explain": "Áp dụng (O+4M+P)/6 = (3+24+15)/6 = 7.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "3-v32",
+          "question": "A mất 3 ngày; B mất 4 ngày sau A. B bắt đầu sớm ở ngày thứ mấy nếu gốc thời gian là 0?",
+          "options": [
+            "0",
+            "4",
+            "3",
+            "7"
+          ],
+          "answer": "C",
+          "explain": "A có ES=0 và EF=3. B phụ thuộc kết thúc A nên ES=3.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "3-v33",
+          "question": "PV=200, EV=150, AC=125. CPI và SPI tương ứng?",
+          "options": [
+            "0,83 và 1,2",
+            "0,75 và 1,2",
+            "1,2 và 1,5",
+            "1,2 và 0,75"
+          ],
+          "answer": "D",
+          "explain": "CPI=150/125=1,2 và SPI=150/200=0,75. Hiệu quả chi phí tốt nhưng khối lượng đạt chậm so kế hoạch.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "3-v34",
+          "question": "Stakeholder có quyền lực cao và quan tâm cao, chiến lược tương tác thường là gì?",
+          "options": [
+            "Quản lý sát và trao đổi thường xuyên",
+            "Chỉ lưu tên rồi không liên hệ",
+            "Gửi cùng một bản tin cho mọi người",
+            "Loại khỏi quyết định"
+          ],
+          "answer": "A",
+          "explain": "Nhóm quyền lực cao, quan tâm cao có thể tác động đáng kể và cần được tham gia phù hợp.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "3-v35",
+          "question": "WBS nêu gói kiểm thử nhưng chưa có lịch. Cần bổ sung gì để lập tiến độ?",
+          "options": [
+            "Chỉ đổi mã màu",
+            "Hoạt động, thời lượng và quan hệ phụ thuộc",
+            "Bỏ tiêu chí nghiệm thu",
+            "Chỉ ghi tổng ngân sách"
+          ],
+          "answer": "B",
+          "explain": "WBS tổ chức phạm vi. Lịch cần hoạt động, thời lượng và logic giữa các hoạt động.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "3-v36",
+          "question": "Rủi ro nhà vận chuyển trễ có khả năng cao và tác động lớn. Hành động phù hợp?",
+          "options": [
+            "Đợi sự kiện xảy ra mới ghi",
+            "Coi là milestone đã đạt",
+            "Giao chủ rủi ro, chuẩn bị phương án thay thế và theo dõi dấu hiệu",
+            "Chỉ tô màu dashboard"
+          ],
+          "answer": "C",
+          "explain": "Rủi ro cần có người theo dõi, phản ứng và điều kiện kích hoạt.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
         }
       ],
       "downloads": [
@@ -1564,6 +1720,45 @@ window.COURSE = {
           "answer": "A",
           "explain": "Giới hạn công việc đang làm giúp nhóm tập trung hoàn thành và làm lộ điểm nghẽn.",
           "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "4-v25",
+          "question": "Product Owner muốn đổi thứ tự Product Backlog dựa trên phản hồi khách. Điều này phản ánh gì?",
+          "options": [
+            "Tối ưu giá trị dựa trên thông tin mới",
+            "Chỉ Scrum Master mới được sắp xếp",
+            "Bắt buộc giữ nguyên mọi ưu tiên mãi mãi",
+            "Thay Definition of Done"
+          ],
+          "answer": "A",
+          "explain": "Product Owner chịu trách nhiệm tối đa hóa giá trị và quản lý Product Backlog.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "4-v26",
+          "question": "Một Increment hoạt động nhưng chưa qua kiểm thử theo Definition of Done. Có thể coi là hoàn thành không?",
+          "options": [
+            "Luôn đạt vì đã viết code",
+            "Chưa đạt Done",
+            "Đạt nếu story point cao",
+            "Đạt khi hết thời gian họp"
+          ],
+          "answer": "B",
+          "explain": "Increment cần đáp ứng Definition of Done đã áp dụng.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "4-v27",
+          "question": "Nhóm muốn xem cách phối hợp có thể cải thiện sau Sprint. Sự kiện nào phù hợp?",
+          "options": [
+            "Sprint Review",
+            "Daily Scrum",
+            "Sprint Retrospective",
+            "Ký charter"
+          ],
+          "answer": "C",
+          "explain": "Retrospective tập trung cải thiện cách nhóm làm việc.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
         }
       ],
       "downloads": [
@@ -1918,6 +2113,45 @@ window.COURSE = {
           "answer": "C",
           "explain": "Làm thêm kéo dài, lỗi tăng và kiệt sức là dấu hiệu cần xem xét tải công việc và điều kiện làm việc.",
           "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "5-v22",
+          "question": "Một chiến dịch có 120 đơn trên 4.000 lượt truy cập. Tỷ lệ đơn trên lượt là bao nhiêu?",
+          "options": [
+            "0,3%",
+            "30%",
+            "3%",
+            "12%"
+          ],
+          "answer": "C",
+          "explain": "120 chia 4000 bằng 0,03, tương đương 3%.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "5-v23",
+          "question": "Dashboard báo chi phí tăng nhưng doanh thu không đổi. Bước đầu nên làm gì?",
+          "options": [
+            "Kết luận dự án thất bại ngay",
+            "Xóa dữ liệu tuần trước",
+            "Chỉ đổi màu biểu đồ",
+            "Kiểm tra kỳ đo, nguồn và nguyên nhân theo từng nhóm chi phí"
+          ],
+          "answer": "D",
+          "explain": "Một chỉ số biến động cần được xác minh trước khi quyết định phản ứng.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "5-v24",
+          "question": "Một yêu cầu mới được gửi sau khi duyệt baseline. PM nên làm gì?",
+          "options": [
+            "Ghi yêu cầu, đánh giá tác động và xin quyết định theo quy trình",
+            "Lặng lẽ thêm việc",
+            "Tự bỏ mọi kiểm thử",
+            "Cập nhật baseline trước khi phân tích"
+          ],
+          "answer": "A",
+          "explain": "Quản lý thay đổi giúp các bên hiểu tác động đến phạm vi, lịch và chi phí.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
         }
       ],
       "downloads": [
@@ -2272,6 +2506,45 @@ window.COURSE = {
           "answer": "D",
           "explain": "Ảnh hưởng từ chuyên môn dựa trên kiến thức, kỹ năng và sự tin cậy trong lĩnh vực liên quan.",
           "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "6-v22",
+          "question": "Trong RACI ai thường chịu trách nhiệm cuối cùng cho kết quả một đầu việc?",
+          "options": [
+            "Informed",
+            "Consulted",
+            "Bất kỳ ai được sao chép email",
+            "Accountable"
+          ],
+          "answer": "D",
+          "explain": "Accountable chịu trách nhiệm cuối cùng, còn Responsible thực hiện công việc.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "6-v23",
+          "question": "Một thành viên thiếu kỹ năng phân tích. Cách hỗ trợ phù hợp là gì?",
+          "options": [
+            "Xác định khoảng cách kỹ năng và đào tạo hoặc ghép người hỗ trợ",
+            "Giao thêm việc không hướng dẫn",
+            "Đổi tên chức danh",
+            "Bỏ luôn mục tiêu chất lượng"
+          ],
+          "answer": "A",
+          "explain": "Phát triển nhóm cần dựa trên khoảng cách kỹ năng và kế hoạch cụ thể.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "6-v24",
+          "question": "Nhóm mới hình thành, vai trò còn chưa rõ. PM nên ưu tiên?",
+          "options": [
+            "Giả định mọi người đã hiểu giống nhau",
+            "Làm rõ mục tiêu, vai trò và cách phối hợp",
+            "Tránh trao đổi",
+            "Đánh giá hiệu suất cuối dự án ngay"
+          ],
+          "answer": "B",
+          "explain": "Nhóm giai đoạn đầu cần định hướng và kỳ vọng rõ.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
         }
       ],
       "downloads": [
@@ -2570,6 +2843,45 @@ window.COURSE = {
           "answer": "A",
           "explain": "Hồ sơ cuối dự án có thể gồm nghiệm thu, hướng dẫn vận hành và bài học kinh nghiệm.",
           "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "7-v18",
+          "question": "Một báo cáo cần gửi đến sponsor mỗi tuần. Kế hoạch truyền thông nên ghi gì?",
+          "options": [
+            "Nội dung, người gửi, kênh, tần suất và người nhận",
+            "Chỉ màu sắc biểu đồ",
+            "Chỉ tên dự án",
+            "Chỉ nơi lưu sau khi dự án kết thúc"
+          ],
+          "answer": "A",
+          "explain": "Các trường này giúp thông tin tới đúng người, đúng lúc và đúng kênh.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "7-v19",
+          "question": "Nhóm 8 người có bao nhiêu cặp kênh giao tiếp tiềm năng?",
+          "options": [
+            "16",
+            "28",
+            "56",
+            "8"
+          ],
+          "answer": "B",
+          "explain": "n(n−1)/2 = 8×7/2 = 28 cặp.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "7-v20",
+          "question": "Hai nhóm hiểu khác nhau về thời hạn bàn giao. Nên làm gì?",
+          "options": [
+            "Chọn ngẫu nhiên một ngày",
+            "Chỉ gửi biểu tượng trạng thái",
+            "Đối chiếu nguồn, thống nhất mốc rồi ghi và xác nhận lại",
+            "Bỏ qua vì đã gửi tin nhắn"
+          ],
+          "answer": "C",
+          "explain": "Cần kiểm tra sự hiểu đúng và tạo nguồn quyết định chung.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
         }
       ],
       "downloads": [
@@ -2879,6 +3191,45 @@ window.COURSE = {
           "answer": "D",
           "explain": "Các hoạt động trên đường găng cần được theo dõi vì chậm trễ có thể ảnh hưởng ngày kết thúc.",
           "hint": "Xác định vai trò của khái niệm trong dự án trước khi chọn."
+        },
+        {
+          "id": "8-v20",
+          "question": "Trong ProjectLibre công việc A kết thúc rồi B mới bắt đầu. Chọn quan hệ nào?",
+          "options": [
+            "Start-to-Start bắt buộc",
+            "Không cần phụ thuộc",
+            "Milestone thay thế task",
+            "Finish-to-Start"
+          ],
+          "answer": "D",
+          "explain": "Finish-to-Start thể hiện B bắt đầu sau khi A kết thúc.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "8-v21",
+          "question": "Sau khi duyệt lịch gốc, cần làm gì để so với tiến độ thực tế?",
+          "options": [
+            "Lưu baseline",
+            "Xóa lịch gốc",
+            "Chuyển mọi task thành milestone",
+            "Xóa tài nguyên"
+          ],
+          "answer": "A",
+          "explain": "Baseline giữ mốc kế hoạch đã duyệt để so sánh sau này.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
+        },
+        {
+          "id": "8-v22",
+          "question": "Bật bộ lọc việc găng làm các việc khác biến mất khỏi màn hình. Chúng có bị xóa không?",
+          "options": [
+            "Có, xóa vĩnh viễn",
+            "Không, filter chỉ thay đổi phần hiển thị",
+            "Có, xóa mọi quan hệ",
+            "Chỉ còn milestone tồn tại"
+          ],
+          "answer": "B",
+          "explain": "Filter giúp tập trung vào một tập công việc, không tự xóa dữ liệu.",
+          "hint": "Tách dữ kiện, xác định khái niệm hoặc công thức, rồi tính hoặc suy luận từng bước."
         }
       ],
       "downloads": [
